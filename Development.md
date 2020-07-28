@@ -47,7 +47,7 @@ Although any IDE that supports the languages should work.
 
 ## Make Scripts
 
-To simplify development once the initial setup is complete you can use the `make` commands.  If runing Windows, you will need to install `make`.
+To simplify development once the initial setup is complete you can use the `make` commands.  If running Windows, you will need to install `make`.
 
 ```bash
 make help
