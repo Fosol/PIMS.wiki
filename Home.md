@@ -14,6 +14,8 @@ The PIMS solution will provide a geo-spatial inventory of properties to assist S
 
 The PIMS technical architecture stack continues to grow as features and enhancements are added. The current components and integrations are listed below;
 
+This is a public site. No private information should be stored here. 
+
 ## Overview
 
 | Title                                                            | Description                                                   |
