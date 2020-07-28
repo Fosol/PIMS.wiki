@@ -18,7 +18,7 @@ The PIMS technical architecture stack continues to grow as features and enhancem
 
 | Title                                                            | Description |
 | ---------------------------------------------------------------- | ----------- |
-| [Start Developing](./Development.md)                             |             |
+| [Start Developing](Development)                             |             |
 | [Architecture](./Architecture.md)                                |             |
 | [GitHub Workflow](./GitHub-Workflow.md)                          |             |
 | [Database](./Database.md)                                        |             |
