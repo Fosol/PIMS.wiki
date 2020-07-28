@@ -12,9 +12,10 @@ This will result in a versions like the following _1.0.34.3435_, or when prepari
 
 ## Versions
 
-| Version       | Name  | Date           | Description           |
-| ------------- | ----- | -------------- | --------------------- |
-| 0.1.0.0-alpha | Bones | March 24, 2020 | Initial alpha release |
+| Version | Name  | Date           | Description                    |
+| ------- | ----- | -------------- | ------------------------------ |
+| 0.1.0.0 | Bones | March 24, 2020 | Initial PoC release            |
+| 0.2.0.0 | MVP   | July 31, 2020  | Minimal Viable Product release |
 
 ## Rollback
 

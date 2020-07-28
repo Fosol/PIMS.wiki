@@ -16,42 +16,42 @@ The PIMS technical architecture stack continues to grow as features and enhancem
 
 ## Overview
 
-| Title                                                            | Description                                                    |
-| ---------------------------------------------------------------- | -------------------------------------------------------------- |
-| [Start Developing](Development)                                  | How to get your local environment setup and start development. |
-| [Architecture](Architecture)                                     |                                                                |
-| [GitHub Workflow](GitHub-Workflow)                               |                                                                |
-| [Database](Database)                                             |                                                                |
-| [API](API)                                                       |                                                                |
-| [Swagger](https://pims.gov.bc.ca/api-docs/index.html)            |                                                                |
-| [APP](APP)                                                       |                                                                |
-| [Security](Architecture-Security)                                |                                                                |
-| [OpenShift](https://github.com/bcgov/PIMS/tree/master/openshift) |                                                                |
-| [DevOps CI/CD](DevOps)                                           |                                                                |
-| [Code Quality](Code-Quality)                                     |                                                                |
-| [Versions](Versions)                                             |                                                                |
+| Title                                                            | Description                                                   |
+| ---------------------------------------------------------------- | ------------------------------------------------------------- |
+| [Start Developing](Development)                                  | How to get your local environment setup and start development |
+| [GitHub Workflow](GitHub-Workflow)                               | GitHub workflow information                                   |
+| [Architecture](Architecture)                                     | PIMS architecture design information                          |
+| [Security](Architecture-Security)                                | PIMS security information                                     |
+| [Database](Database)                                             | PIMS database design information                              |
+| [API](API)                                                       | PIMS RESTful API information                                  |
+| [Swagger](https://pims.gov.bc.ca/api-docs/index.html)            | Swagger documentation for API                                 |
+| [APP](APP)                                                       | PIMS Application information                                  |
+| [OpenShift](https://github.com/bcgov/PIMS/tree/master/openshift) | OpenShift documentation                                       |
+| [DevOps CI/CD](DevOps)                                           | DevOps documentation                                          |
+| [Code Quality](Code-Quality)                                     | Code Quality information                                      |
+| [Versions](Versions)                                             | Version information                                           |
 
 ## Features
 
-| Title                                    | Description |
-| ---------------------------------------- | ----------- |
-| [Light Workflow Engine](Workflow-Engine) |             |
-| [Notifications](Notifications)           |             |
+| Title                                    | Description                                  |
+| ---------------------------------------- | -------------------------------------------- |
+| [Light Workflow Engine](Workflow-Engine) | Workflow architecture design information     |
+| [Notifications](Notifications)           | Notification architecture design information |
 
 ## Tools
 
-| Title                          | Description |
-| ------------------------------ | ----------- |
-| [Converter](Converter)         |             |
-| [Importer](Importer)           |             |
-| [Keycloak Sync](Keycloak-Sync) |             |
+| Title                          | Description                                       |
+| ------------------------------ | ------------------------------------------------- |
+| [Converter](Converter)         | Converter Excel Worksheets into JSON              |
+| [Importer](Importer)           | Parse JSON files and send them to an API endpoint |
+| [Keycloak Sync](Keycloak-Sync) | Synchronize Keycloak with PIMS                    |
 
-## SRES Process Documentation
+## SRES Workflow Process Documentation
 
-| Title                                                                       | Description |
-| --------------------------------------------------------------------------- | ----------- |
-| [Submit Surplus Property Process Project](Workflow-Submit-Disposal)         |             |
-| [Assess Surplus Property Process Project Request](Workflow-Assess-Disposal) |             |
+| Title                                                                       | Description                                |
+| --------------------------------------------------------------------------- | ------------------------------------------ |
+| [Submit Surplus Property Process Project](Workflow-Submit-Disposal)         | SRES Workflow to submit a disposal project |
+| [Assess Surplus Property Process Project Request](Workflow-Assess-Disposal) | SRES Workflow to assess a disposal project |
 
 ### Components
 

@@ -1,7 +1,5 @@
 # Notifications
 
-> NOTE - This represents the proposed design of the **Notification Workflow Engine**, not the current implementation.
-
 PIMS requires the ability to send email notifications to agencies to inform them of properties that are approved for the Enhanced Referral Program (ERP).
 
 To support email notifications PIMS will be required to maintain a list of notification templates that can be populated with data through variable insertion.
@@ -158,10 +156,10 @@ Additionally this will provide a future ability to resend or cancel notification
 
 ### API Endpoints
 
-| URL                           | HTTP | Query | Body | Description                                    |
-| ----------------------------- | :--: | ----- | ---- | ---------------------------------------------- |
-| /api/notifications/queue/{id} | GET  |       |      | Return the notification for the specified 'id' |
-| /api/notifications/queue/{id} | PUT  |       |      | Update the notification status from CHES       |
+| URL                           | HTTP  | Query | Body | Description                                    |
+| ----------------------------- | :---: | ----- | ---- | ---------------------------------------------- |
+| /api/notifications/queue/{id} |  GET  |       |      | Return the notification for the specified 'id' |
+| /api/notifications/queue/{id} |  PUT  |       |      | Update the notification status from CHES       |
 
 ## Entity Relational Diagram
 
