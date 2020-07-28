@@ -14,51 +14,68 @@ The PIMS solution will provide a geo-spatial inventory of properties to assist S
 
 The PIMS technical architecture stack continues to grow as features and enhancements are added. The current components and integrations are listed below;
 
-## Documentation
+## Overview
 
-- [Architecture](./ARCHITECTURE.md)
-- [Start Developing](./DEVELOPMENT.md)
-- [GitHub Workflow](./GITHUB-WORKFLOW.md)
-- [Database](./DATABASE.md)
-- [Backend API](../backend/README.md)
-  - [Swagger](https://pims-dev.pathfinder.gov.bc.ca/api-docs/index.html)
-- [Frontend APP](../frontend/README.md)
-- [Security](./SECURITY-INFO.md)
-- [OpenShift](../openshift/README.md)
-- [DevOps CI/CD](./DEVOPS.md)
-- [Code Quality](./CODE-QUALITY.md)
-- [Versions](./VERSIONS.md)
+| Title                                                            | Description |
+| ---------------------------------------------------------------- | ----------- |
+| [Start Developing](./Development.md)                             |             |
+| [Architecture](./Architecture.md)                                |             |
+| [GitHub Workflow](./GitHub-Workflow.md)                          |             |
+| [Database](./Database.md)                                        |             |
+| [API](./api/API.md)                                              |             |
+| [Swagger](https://pims.gov.bc.ca/api-docs/index.html)            |             |
+| [APP](../frontend/README.md)                                     |             |
+| [Security](./Architecture-Security.md)                           |             |
+| [OpenShift](https://github.com/bcgov/PIMS/tree/master/openshift) |             |
+| [DevOps CI/CD](./DevOps.md)                                      |             |
+| [Code Quality](./Code-Quality.md)                                |             |
+| [Versions](./Versions.md)                                        |             |
+
+## Features
+
+| Title                                                  | Description |
+| ------------------------------------------------------ | ----------- |
+| [Light Workflow Engine](./features/Workflow-Engine.md) |             |
+| [Notifications](./features/Notifications.md)           |             |
+
+## Tools
+
+| Title                                     | Description |
+| ----------------------------------------- | ----------- |
+| [Converter](./tools/Converter.md)         |             |
+| [Importer](./tools/Importer.md)           |             |
+| [Keycloak Sync](./tools/Keycloak-Sync.md) |             |
 
 ## SRES Process Documentation
 
-- [Workflows](./WORKFLOWS.md)
-- [Notifications](./sres/NOTIFICATIONS.md)
-- [Submit Surplus Property Process Project](./sres/SUBMIT-DISPOSAL.md)
-- [Assess Surplus Property Process Project Request](./sres/ASSESS-DISPOSAL.md)
+| Title                                                                        | Description |
+| ---------------------------------------------------------------------------- | ----------- |
+| [Submit Surplus Property Process Project](./sres/Submit-Disposal.md)         |             |
+| [Assess Surplus Property Process Project Request](./sres/Assess-Disposal.md) |             |
 
 ### Components
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                | Component             | Technical Stack      |              Version | Description                                                                                                              |
-| --------------------------------------------------- | --------------------- | -------------------- | -------------------: | ------------------------------------------------------------------------------------------------------------------------ |
-|                                                     | **Application**       |
-| <img src="./images/logo-react.svg" width="25">      | Front-end application | React/Node           |           16.12.0/10 | UI for PIMS                                                                                                              |
-| <img src="./images/logo-dotnetcore.svg" width="25"> | Back-end API          | .NET Core            |                  3.1 | RESTful Open API for data access                                                                                         |
-| <img src="./images/logo-mssql.svg" width="25">      | Backend database      | MSSQL                |                 2019 | Inventory datasource                                                                                                     |
-| <img src="./images/logo-keycloak.png" width="25">   | Authentication        | KeyCloak             | 7&#46;3&#46;0&#46;GA | Authenticate users                                                                                                       |
-|                                                     | **GIS**               |
-| <img src="./images/logo-leaflett.png" width="25">   | Mapping               | Leaflet              |                      | Source for UI maps                                                                                                       |
-|                                                     | **Infrastructure**    |
-| <img src="./images/logo-github.svg" width="25">     | Source Code           | GitHub               |                      | Source code repository                                                                                                   |
-| <img src="./images/logo-github.svg" width="25">     | GitHub Actions        | GitHub               |                      | GitHub Actions ensure stability before allowing merge                                                                    |
-| <img src="./images/logo-OpenShift.svg" width="25">  | Cloud Hosting         | OpenShift            |                 3.11 | Environment for solution                                                                                                 |
-| <img src="./images/logo-OpenShift.svg" width="25">  | DevOps Hosting        | OpenShift            |                 3.11 | CI/CD pipeline environment                                                                                               |
-| <img src="./images/logo-jenkins.svg" width="25">    | DevOps Pipeline       | Jenkins              |              2.138.4 | CI/CD pipeline tooling                                                                                                   |
-| <img src="./images/logo-docker.svg" width="25">     | Containers            | Docker               |                      | Container platform tooling                                                                                               |
-| <img src="./images/oauth-2.svg" width="25">         | Authentication        | Open ID Connect      |                  2.0 | Identity membership managed by IDIR, BCeID and GitHub                                                                    |
-| <img src="./images/logo-dotnetcore.svg" width="25"> | EF Core               | EntityFramework Core |                3.1.3 | A lightweight, extensible, open source and cross-platform version of the popular Entity Framework data access technology |
-| <img src="./images/redux.svg" width="25">           | Redux                 | React+Redux          |                4.0.5 | A Predictable State Container for JS Apps                                                                                |
-| <img src="./images/formik.png" width="25">          | Formik                | React+Formik         |                2.1.4 | Build forms in React, without the tears                                                                                  |
-| <img src="./images/typescript.svg" width="25">      | Typescript            | Javascript           |                3.7.3 | TypeScript is a typed superset of JavaScript that compiles to plain JavaScript.                                          |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                | Component          | Technical Stack      |              Version | Description                                                                                                              |
+| --------------------------------------------------- | ------------------ | -------------------- | -------------------: | ------------------------------------------------------------------------------------------------------------------------ |
+|                                                     | **Application**    |
+| <img src="./images/logo-react.svg" width="25">      | Application        | React/Node           |           16.12.0/10 | UI for PIMS                                                                                                              |
+| <img src="./images/logo-dotnetcore.svg" width="25"> | API                | .NET Core            |                  3.1 | RESTful Open API for data access                                                                                         |
+| <img src="./images/logo-mssql.svg" width="25">      | Database           | MSSQL                |                 2019 | Inventory datasource                                                                                                     |
+| <img src="./images/logo-keycloak.png" width="25">   | Authentication     | KeyCloak             | 7&#46;3&#46;0&#46;GA | Authenticate users                                                                                                       |
+|                                                     | **GIS**            |
+| <img src="./images/logo-leaflett.png" width="25">   | Mapping            | Leaflet              |                      | Source for UI maps                                                                                                       |
+|                                                     | **Infrastructure** |
+| <img src="./images/logo-github.svg" width="25">     | Source Code        | GitHub               |                      | Source code repository                                                                                                   |
+| <img src="./images/logo-github.svg" width="25">     | GitHub Actions     | GitHub               |                      | GitHub Actions ensure stability before allowing merge                                                                    |
+| <img src="./images/logo-OpenShift.svg" width="25">  | Cloud Hosting      | OpenShift            |                 3.11 | Environment for solution                                                                                                 |
+| <img src="./images/logo-OpenShift.svg" width="25">  | DevOps Hosting     | OpenShift            |                 3.11 | CI/CD pipeline environment                                                                                               |
+| <img src="./images/logo-jenkins.svg" width="25">    | DevOps Pipeline    | Jenkins              |              2.138.4 | CI/CD pipeline tooling                                                                                                   |
+| <img src="./images/logo-docker.svg" width="25">     | Containers         | Docker               |                      | Container platform tooling                                                                                               |
+| <img src="./images/oauth-2.svg" width="25">         | Authentication     | Open ID Connect      |                  2.0 | Identity membership managed by IDIR, BCeID and GitHub                                                                    |
+| <img src="./images/logo-dotnetcore.svg" width="25"> | EF Core            | EntityFramework Core |                3.1.3 | A lightweight, extensible, open source and cross-platform version of the popular Entity Framework data access technology |
+| <img src="./images/redux.svg" width="25">           | Redux              | React+Redux          |                4.0.5 | A Predictable State Container for JS Apps                                                                                |
+| <img src="./images/formik.png" width="25">          | Formik             | React+Formik         |                2.1.4 | Build forms in React, without the tears                                                                                  |
+| <img src="./images/typescript.svg" width="25">      | Typescript         | Javascript           |                3.7.3 | TypeScript is a typed superset of JavaScript that compiles to plain JavaScript.                                          |
 
 ## Tools
 
@@ -69,6 +86,7 @@ There are a number of tools used to develop and analyze the PIMS project.
 |     <img src="./images/codecov.svg" width="25">      | [CodeCov](https://codecov.io/gh/bcgov/PIMS)                                                                                                                                                                                                                                                                                                                                              | Improve your code review workflow and quality. Codecov provides highly integrated tools to group, merge, archive, and compare coverage reports.                                                                                                                                           |
 | <img src="./images/logo-uptimerobot.svg" width="25"> | [UptimeRobot](https://stats.uptimerobot.com/M7nQzH52nW)                                                                                                                                                                                                                                                                                                                                  | Uptime Robot is all about helping you to keep your websites up                                                                                                                                                                                                                            |
 |  <img src="./images/logo-sonarqube.png" width="25">  | [SonarQube](https://sonarqube-jcxjin-tools.pathfinder.gov.bc.ca/about)                                                                                                                                                                                                                                                                                                                   | SonarQube empowers all developers to write cleaner and safer code.                                                                                                                                                                                                                        |
+|   <img src="./images/snyk-avatar.png" width="25">    | [Snyk](https://app.snyk.io/org/bc-gov/)                                                                                                                                                                                                                                                                                                                                                  | Automatically find, prioritize and fix vulnerabilities in your open source dependencies throughout your development process.                                                                                                                                                              |
 |    <img src="./images/logo-jira.png" width="25">     | [Jira](https://pimsteam.atlassian.net/secure/RapidBoard.jspa?rapidView=33&projectKey=PIMS&view=planning&issueLimit=100)                                                                                                                                                                                                                                                                  | The #1 software development tool used by agile teams                                                                                                                                                                                                                                      |
 | <img src="./images/logo-confluence.png" width="25">  | [Confluence](https://pimsteam.atlassian.net/wiki/spaces/PIMS/overview)                                                                                                                                                                                                                                                                                                                   | Confluence is your team workspace where knowledge and collaboration meet to achieve great things.                                                                                                                                                                                         |
 |    <img src="./images/logo-miro.png" width="25">     | [Miro](https://miro.com/app/board/o9J_ku8iw90=/)                                                                                                                                                                                                                                                                                                                                         | Scalable, secure, cross-device and enterprise-ready team collaboration whiteboard for distributed teams.                                                                                                                                                                                  |
