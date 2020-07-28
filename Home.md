@@ -64,11 +64,11 @@ The PIMS technical architecture stack continues to grow as features and enhancem
 | <img src="./images/logo-keycloak.png" width="25">   | Authentication     | KeyCloak             | 7&#46;3&#46;0&#46;GA | Authenticate users                                                                                                       |
 |                                                     | **GIS**            |
 | <img src="./images/logo-leaflett.png" width="25">   | Mapping            | Leaflet              |                      | Source for UI maps                                                                                                       |
-| <img src="./images/gov-bc-logo.svg" width="25">     | Layers             | Data BC              |                      |
-| <img src="./images/gov-bc-logo.svg" width="25">     | Civic Address      | Geocoder             |                      |
-| <img src="./images/gov-bc-logo.svg" width="25">     | PID                | Geocoder             |                      |
+| <img src="./images/gov-bc-logo.svg" width="25">     | Layers             | Data BC              |                      | Mapping layers (i.e. parcel boundaries)                                                                                  |
+| <img src="./images/gov-bc-logo.svg" width="25">     | Civic Address      | Geocoder             |                      | Validating and fetching Civic Addresses                                                                                  |
+| <img src="./images/gov-bc-logo.svg" width="25">     | PID                | Geocoder             |                      | Fetching PIDs for validated addresses                                                                                    |
 |                                                     | **Notifications**  |                      |                      |
-| <img src="./images/gov-bc-logo.svg" width="25">     | Email              | CHES                 |                      |
+| <img src="./images/gov-bc-logo.svg" width="25">     | Email              | CHES                 |                      | Notification via Common Hosted Email Service                                                                             |
 |                                                     | **Infrastructure** |
 | <img src="./images/logo-github.svg" width="25">     | Source Code        | GitHub               |                      | Source code repository                                                                                                   |
 | <img src="./images/logo-github.svg" width="25">     | GitHub Actions     | GitHub               |                      | GitHub Actions ensure stability before allowing merge                                                                    |
