@@ -107,12 +107,12 @@ Read more - [here](https://docs.openshift.com/container-platform/4.3/openshift_i
 
 During a Sprint there will be numerous commits to the `dev` branch. These will trigger the `cicd-pipeline` to build, test, scan, tag and deploy a new release to the **DEV** environment (optionally to the **TEST** environment).
 
-![cicd-pipeline](./images/cicd-pipeline.png)
+![cicd-pipeline](ages/cicd-pipeline.png)
 
 ## Production Releases
 
 Every Sprint a new releasable increment is developed.
-These new releases will follow our [versioning](./VERSIONS.md) strategy (`1.0.0` = `[major.minor.patch]`).
+These new releases will follow our [versioning](RSIONS) strategy (`1.0.0` = `[major.minor.patch]`).
 
 When a releasable increment is ready a PR will be created to merge the `dev` branch into the `master` branch. Upon review and acceptance the `master` branch will be updated, which will inform the Jenkins pipeline to automatically build and deploy a new release to the **TEST** environment.
 
@@ -122,7 +122,7 @@ After QA and UAT of the release in the **TEST** environment has been approved a 
 
 During the production release a full database backup will occur of the production data. This will be performed in the case of an immediate rollback being required after a failed deployment.
 
-![cicd-prod-pipeline](./images/cicd-prod-pipeline.png)
+![cicd-prod-pipeline](ages/cicd-prod-pipeline.png)
 
 ### Production Release Steps
 

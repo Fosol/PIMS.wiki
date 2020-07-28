@@ -1,6 +1,6 @@
 # PIMS API Versioning
 
-Refer to the [Versioning](../Versions.md) documentation for more information.
+Refer to the [Versioning](sions) documentation for more information.
 
 How to configure csharp project versions [here](https://andrewlock.net/version-vs-versionsuffix-vs-packageversion-what-do-they-all-mean/).
 

@@ -246,4 +246,4 @@ git push origin myrevert
 
 ### Attribution
 
-This page heavily borrowed from the [kubernetes.io](https://github.com/kubernetes/community/blob/master/contributors/guide/github-workflow.md) project.
+This page heavily borrowed from the [kubernetes.io](https://github.com/kubernetes/community/blob/master/contributors/guide/github-workflow) project.

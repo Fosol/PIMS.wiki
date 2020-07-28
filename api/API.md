@@ -8,11 +8,11 @@ More information [here](https://github.com/bcgov/PIMS/tree/master/backend).
 
 ## Table of Contents
 
-| Title                         | Description                                     |
-| ----------------------------- | ----------------------------------------------- |
-| [Data Access Layer](./DAL.md) | Data Access Layer (DAL) information.            |
-| [Database](./Database.md)     | How to manage the database and data migrations. |
-| [Versioning](./Versioning.md) | Version information.                            |
+| Title                    | Description                                     |
+| ------------------------ | ----------------------------------------------- |
+| [Data Access Layer](DAL) | Data Access Layer (DAL) information.            |
+| [Database](API-Database) | How to manage the database and data migrations. |
+| [Versioning](Versioning) | Version information.                            |
 
 ## Swagger
 
@@ -35,7 +35,7 @@ See Microsoft's AspNet Api Versioning plugin [here](https://github.com/microsoft
 The API is monitored through an internal healthcheck library.
 The project HealthChecks.UI is a minimal UI interface that stores and shows the health checks results from the configured HealthChecks uris.
 
-See Microsoft AspNet Diagnostics Health Checks [here](https://github.com/Xabaril/AspNetCore.Diagnostics.HealthChecks/blob/master/README.md).
+See Microsoft AspNet Diagnostics Health Checks [here](https://github.com/Xabaril/AspNetCore.Diagnostics.HealthChecks/blob/master/README).
 
 Health checks are configured to run against /api/live and /api/ready endpoints. These correspond to the kubernetes concepts of liveliness and readiness, see [here](https://docs.openshift.com/container-platform/3.11/dev_guide/application_health.html). 
 

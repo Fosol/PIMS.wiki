@@ -2,7 +2,7 @@
 
 The API uses a Entity Framework Core as the ORM to communicate with the data-source. Currently it is configured and coded to use an MS-SQL database.
 
-- [Database Documentation](../Database.md)
+- [Database Documentation](Database)
 - [Entity Framework Core](https://docs.microsoft.com/en-us/ef/core/)
 - [Entity Provider - MS-SQL](https://docs.microsoft.com/en-us/ef/core/providers/sql-server/?tabs=dotnet-core-cli)
 - [Docker Hub - MS-SQL](https://hub.docker.com/_/microsoft-mssql-server)

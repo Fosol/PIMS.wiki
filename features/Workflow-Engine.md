@@ -31,7 +31,11 @@ This provides a way to identify a checklist of activities for each status that s
 
 ## Workflows
 
-There are currently two workflows;
+Here are the currently supported workflows;
 
-- [Submit Surplus Property Process Project](./sres/SUBMIT-DISPOSAL.md)
-- [Assess Surplus Property Process Project Request](./sres/ASSESS-DISPOSAL.md)
+- [Submit Surplus Property Project](Workflow-Submit-Disposal)
+- [Assess Surplus Property Project Request](Workflow-Assess-Disposal)
+- [Assess an ERP Exemption Request](Workflow-Assess-Exemption)
+- [Assess a Surplus Property Project Request with an approved Exemption](Workflow-Assess-Exemption-Disposal)
+- [Enhanced Referral Program](Workflow-ERP)
+- [Surplus Property List](Workflow-SPL)

@@ -2,7 +2,7 @@
 
 The PIMS solution follows a standardized approach which keeps each component independent and within its own container. This allows for scalability that can be applied dynamically when required. As the solution is developed the architecture will reflect this change by becoming more complex and including additional components (i.e. caching, load balancing, services).
 
-![solution architecture](./images/arch-01.png)
+![solution architecture](images/arch-01.png)
 
 ## Membership
 
@@ -14,7 +14,7 @@ The front-end application is a React app. It is hosted by Nginx and the React ap
 
 Additionally there is a 3rd party dependency with Leaflet for GIS maps and functionality.
 
-![solution architecture](./images/arch-app-01.png)
+![solution architecture](images/arch-app-01.png)
 
 ## API Architecture
 
@@ -22,7 +22,7 @@ The back-end application is a .NET Core 3.1 RESTful API app. It is hosted in a L
 
 The API is connected to an Microsoft SQL database hosted in a Linux container.
 
-![solution architecture](./images/arch-api-01.png)
+![solution architecture](images/arch-api-01.png)
 
 ## OpenShift Architecture
 
@@ -30,4 +30,4 @@ The DevOps platform that supports CI/CD along with the Operations platform envir
 
 The PIMS solution will be hosted within the OpenShift environment provided by the Exchange Lab ([here](https://console.pathfinder.gov.bc.ca:8443/console/projects)).
 
-![solution architecture](./images/arch-openshift-01.png)
+![solution architecture](images/arch-openshift-01.png)

@@ -5,7 +5,7 @@ PIMS is architected and built to adhere to OCIO Information Security Standards.
 ## Summary or Architecture
 
 This is a highlevel summary of the architecture simply for the purpose of addressing security.
-In-depth documentation on the various components and technology is found here [Git](./README.md).
+In-depth documentation on the various components and technology is found here [Git](README).
 
 ### Authentication
 
@@ -136,8 +136,8 @@ The API is versioned and all URLs adhere to their version.
 #### 3.1 Data Administration Standard
 
 All data within PIMS is currently hosted within the API database.
-The Data Model is expressed in the following [ERD](./DATABASE.md).
-The entities that compose the database are designed through Code-First modeling provided by Entity Framework Core (EF Core), and can be found within Data Access Layer (DAL) [source](../backend/dal/Migrations/PimsContextModelSnapshot.cs).
+The Data Model is expressed in the following [ERD](DATABASE).
+The entities that compose the database are designed through Code-First modeling provided by Entity Framework Core (EF Core), and can be found within Data Access Layer (DAL) [source](backend/dal/Migrations/PimsContextModelSnapshot.cs).
 All access to the database is managed by the DAL which applies security through the before-mentioned Claim based Identity.
 
 The intent of PIMS is a shared resource between all agencies/ministries to maintain inventory of property for the purpose of disposal and aquisition.

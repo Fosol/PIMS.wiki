@@ -16,42 +16,42 @@ The PIMS technical architecture stack continues to grow as features and enhancem
 
 ## Overview
 
-| Title                                                            | Description |
-| ---------------------------------------------------------------- | ----------- |
-| [Start Developing](./Development.md)                             |             |
-| [Architecture](./Architecture.md)                                |             |
-| [GitHub Workflow](./GitHub-Workflow.md)                          |             |
-| [Database](./Database.md)                                        |             |
-| [API](./api/API.md)                                              |             |
-| [Swagger](https://pims.gov.bc.ca/api-docs/index.html)            |             |
-| [APP](../frontend/README.md)                                     |             |
-| [Security](./Architecture-Security.md)                           |             |
-| [OpenShift](https://github.com/bcgov/PIMS/tree/master/openshift) |             |
-| [DevOps CI/CD](./DevOps.md)                                      |             |
-| [Code Quality](./Code-Quality.md)                                |             |
-| [Versions](./Versions.md)                                        |             |
+| Title                                                            | Description                                                    |
+| ---------------------------------------------------------------- | -------------------------------------------------------------- |
+| [Start Developing](Development)                                  | How to get your local environment setup and start development. |
+| [Architecture](Architecture)                                     |                                                                |
+| [GitHub Workflow](GitHub-Workflow)                               |                                                                |
+| [Database](Database)                                             |                                                                |
+| [API](API)                                                       |                                                                |
+| [Swagger](https://pims.gov.bc.ca/api-docs/index.html)            |                                                                |
+| [APP](APP)                                                       |                                                                |
+| [Security](Architecture-Security)                                |                                                                |
+| [OpenShift](https://github.com/bcgov/PIMS/tree/master/openshift) |                                                                |
+| [DevOps CI/CD](DevOps)                                           |                                                                |
+| [Code Quality](Code-Quality)                                     |                                                                |
+| [Versions](Versions)                                             |                                                                |
 
 ## Features
 
-| Title                                                  | Description |
-| ------------------------------------------------------ | ----------- |
-| [Light Workflow Engine](./features/Workflow-Engine.md) |             |
-| [Notifications](./features/Notifications.md)           |             |
+| Title                                    | Description |
+| ---------------------------------------- | ----------- |
+| [Light Workflow Engine](Workflow-Engine) |             |
+| [Notifications](Notifications)           |             |
 
 ## Tools
 
-| Title                                     | Description |
-| ----------------------------------------- | ----------- |
-| [Converter](./tools/Converter.md)         |             |
-| [Importer](./tools/Importer.md)           |             |
-| [Keycloak Sync](./tools/Keycloak-Sync.md) |             |
+| Title                          | Description |
+| ------------------------------ | ----------- |
+| [Converter](Converter)         |             |
+| [Importer](Importer)           |             |
+| [Keycloak Sync](Keycloak-Sync) |             |
 
 ## SRES Process Documentation
 
-| Title                                                                        | Description |
-| ---------------------------------------------------------------------------- | ----------- |
-| [Submit Surplus Property Process Project](./sres/Submit-Disposal.md)         |             |
-| [Assess Surplus Property Process Project Request](./sres/Assess-Disposal.md) |             |
+| Title                                                                       | Description |
+| --------------------------------------------------------------------------- | ----------- |
+| [Submit Surplus Property Process Project](Workflow-Submit-Disposal)         |             |
+| [Assess Surplus Property Process Project Request](Workflow-Assess-Disposal) |             |
 
 ### Components
 
