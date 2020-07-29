@@ -10,9 +10,13 @@
 
 The PIMS solution will provide a geo-spatial inventory of properties to assist Strategic Real Estate Services branch of Real Property Division to manage and oversee the disposal of assets surplus to government, optimize the benefits to the government and citizens of BC related to the management of public real estate assets, and be a trusted source for accurate information for Government owned titled property.
 
+> This is a public site. No private information should be stored here.
+
 ## Description
 
 PIMS provides a securely shared central inventory of properties, and a claim based workflow engine that assists agencies in the disposal of properties. PIMS is an opensource microservice container platform, built from the ground-up to support reuse, scalability, and customizability. In addition to a web application, the open API can provide integration with 3rd parties and other agencies.
+
+PIMS provides a way for agencies to manage their inventory of properties and control who has access to this information, along with what they can do with it. It provides a way to follow mandated processes to identify and dispose of properties through the Surplus Property Program (SPP). Properties can now be reviewed co-operatively to provide approval and to identify issues.
 
 ### Overview
 
@@ -24,15 +28,13 @@ Designed and developed to support continous development through transparent Agil
 
 ![Architectural Summary](images/architecture-summary.png)
 
-The PIMS technical architecture stack continues to grow as features and enhancements are added. The current components and integrations are listed below;
-
-This is a public site. No private information should be stored here.
-
 DevOps CI/CD pipelines, configuration, scans and testing all setup and running (infrastructure as code). Commits to the `dev` branch are immediately built, tested, scanned and deployed to the **DEV** environment for **QA**. Merges to the `master` branch are tagged, built, tested, scanned and deployed to the **TEST** environment for **UAT**. Upon approval tagged artifacts can be deployed to the **PROD** environment.
 
 ### DevOps Summary
 
 ![DevOPs](images/devops-overview.png)
+
+The PIMS technical architecture stack continues to grow as features and enhancements are added. The current components and integrations are listed below;
 
 ## Overview
 
