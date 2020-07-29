@@ -17,7 +17,7 @@ This will require working closely with Data Systems and Services Branch of Digit
 
 
 
-Resources 
+Resources: 
 
 DataBC Products & Services: https://www2.gov.bc.ca/gov/content?id=A3358A6053464AE484A105D6E877833F	
 
