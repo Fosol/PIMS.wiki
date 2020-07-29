@@ -4,7 +4,7 @@ Links for Question 4 of SWU
 
  DataBC products: 
 
- 1.BC Address Geocoder https://tinyurl.com/y56e6548 
+ 1. BC Address Geocoder https://tinyurl.com/y56e6548 
  1. BC Route Planner https://tinyurl.com/y6cdmd3b https://tinyurl.com/y2b2s5am
  1. Simple Map Kit based on Leaflet https://tinyurl.com/y3zn98vk
  1. BC Geographic Warehouse (BCGW) Spatial Data 
