@@ -18,7 +18,7 @@ PIMS provides a securely shared central inventory of properties, and a claim bas
 
 ![Overview](images/pims-overview.png)
 
-Designed and developed to support continous development through transparent Agile processes. DevOps CI/CD pipelines, configuration, scans and testing all setup and running (infrastructure as code). Developers are able to replicate the whole architecture locally to build, debug and enhance.
+Designed and developed to support continous development through transparent Agile processes. Developers are able to replicate the whole architecture locally to build, debug and enhance.
 
 ### Architectural Summary
 
@@ -26,7 +26,13 @@ Designed and developed to support continous development through transparent Agil
 
 The PIMS technical architecture stack continues to grow as features and enhancements are added. The current components and integrations are listed below;
 
-This is a public site. No private information should be stored here. 
+This is a public site. No private information should be stored here.
+
+DevOps CI/CD pipelines, configuration, scans and testing all setup and running (infrastructure as code). Commits to the `dev` branch are immediately built, tested, scanned and deployed to the **DEV** environment for **QA**. Merges to the `master` branch are tagged, built, tested, scanned and deployed to the **TEST** environment for **UAT**. Upon approval tagged artifacts can be deployed to the **PROD** environment.
+
+### DevOps Summary
+
+![DevOPs](images/devops-overview.png)
 
 ## Overview
 
