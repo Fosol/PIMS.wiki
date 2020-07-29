@@ -12,6 +12,18 @@ The PIMS solution will provide a geo-spatial inventory of properties to assist S
 
 ## Description
 
+PIMS provides a securely shared central inventory of properties, and a claim based workflow engine that assists agencies in the disposal of properties. PIMS is an opensource microservice container platform, built from the ground-up to support reuse, scalability, and customizability. In addition to a web application, the open API can provide integration with 3rd parties and other agencies.
+
+### Overview
+
+![Overview](images/pims-overview.png)
+
+Designed and developed to support continous development through transparent Agile processes. DevOps CI/CD pipelines, configuration, scans and testing all setup and running (infrastructure as code). Developers are able to replicate the whole architecture locally to build, debug and enhance.
+
+### Architectural Summary
+
+![Architectural Summary](images/architecture-summary.png)
+
 The PIMS technical architecture stack continues to grow as features and enhancements are added. The current components and integrations are listed below;
 
 This is a public site. No private information should be stored here. 
