@@ -13,9 +13,6 @@ Links for Question 4 of SWU
 
 
 
-This will require working closely with Data Systems and Services Branch of Digital Platforms and Data Division of the Office of the Chief Information Officer (Delivering DataBC Program).
-
-
 
 Resources: 
 
