@@ -163,4 +163,4 @@ Additionally this will provide a future ability to resend or cancel notification
 
 ## Entity Relational Diagram
 
-![Datamodel](../images/notifications-erd.png)
+![Datamodel](images/notifications-erd.png)
