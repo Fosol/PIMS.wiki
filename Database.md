@@ -25,7 +25,7 @@ The primary purpose of this datasource is to maintain an inventory of properties
 
 ### Enterprise Relational Diagram
 
-![database](ages/db-erd.png)
+![database](images/db-erd.png)
 
 ## Object Information
 
