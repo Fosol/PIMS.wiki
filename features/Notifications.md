@@ -34,7 +34,7 @@ To support delayed notifications, the project status trigger will also include a
 | Days       | Send notification `x` days from the current date, using the `DelayDays` value |
 | SetDay     | Prompt the user to select a date that the notification will be sent on        |
 
-![Workflow](notification-workflow.png)
+![Workflow](../images/notification-workflow.png)
 
 ### API Notication Response
 
@@ -156,11 +156,11 @@ Additionally this will provide a future ability to resend or cancel notification
 
 ### API Endpoints
 
-| URL                           | HTTP  | Query | Body | Description                                    |
-| ----------------------------- | :---: | ----- | ---- | ---------------------------------------------- |
-| /api/notifications/queue/{id} |  GET  |       |      | Return the notification for the specified 'id' |
-| /api/notifications/queue/{id} |  PUT  |       |      | Update the notification status from CHES       |
+| URL                           | HTTP | Query | Body | Description                                    |
+| ----------------------------- | :--: | ----- | ---- | ---------------------------------------------- |
+| /api/notifications/queue/{id} | GET  |       |      | Return the notification for the specified 'id' |
+| /api/notifications/queue/{id} | PUT  |       |      | Update the notification status from CHES       |
 
 ## Entity Relational Diagram
 
-![Datamodel](images/notifications-erd.png)
+![Datamodel](../images/notifications-erd.png)
