@@ -43,6 +43,8 @@ Although any IDE that supports the languages should work.
     - [.NET Core SDK](https://dotnet.microsoft.com/download/dotnet-core/3.1)
     - [EF CLI](https://docs.microsoft.com/en-us/ef/core/miscellaneous/cli/dotnet)
 
+    **Seed Data** You will need to request a JSON file that contains properties for the import to work.
+
     ```bash
     make setup
     ```
