@@ -38,7 +38,14 @@ Although any IDE that supports the languages should work.
 
     **/tools/import/.env** - `Auth__Keycloak__Secret={client secret}`
 
-5.  Setup your local development container enviroment. This will require installing `.NET Core CLI` and the `.NET Core EF CLI`.
+5.  Update your `hosts` file to include `127.0.0.1 keycloak`
+
+    - This is only required if you want to run the API locally instead of within a container.
+    - Windows: edit file `C:\Windows\System32\drivers\etc\hosts`
+    - Mac: edit file `/private/etc/hosts`
+    - Add the line `127.0.0.1 keycloak` so that the domain name will resolve when running the API locally.
+
+6.  Setup your local development container enviroment. This will require installing `.NET Core CLI` and the `.NET Core EF CLI`.
 
     - [.NET Core SDK](https://dotnet.microsoft.com/download/dotnet-core/3.1)
     - [EF CLI](https://docs.microsoft.com/en-us/ef/core/miscellaneous/cli/dotnet)
@@ -63,7 +70,7 @@ Although any IDE that supports the languages should work.
     cd ../../
     ```
 
-6.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
+7.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
 
 ## Make Scripts
 
