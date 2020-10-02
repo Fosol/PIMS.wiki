@@ -42,7 +42,7 @@ This service is fully configurable and also provides a way to adhoc backup, veri
 | --------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
 | [DevOps configuration](https://github.com/bcgov/PIMS/blob/dev/openshift/templates/backup/README.md) | How to configure database backup for each environment                      |
 | [Container image](https://github.com/BCDevOps/backup-container)                                     | Detailed information about the database backup container and configuration |
-| [Disaster Recovery](./database/Disaster-Recovery.md)                                                | How to use the database backup and recovery scripts                        |
+| [Disaster Recovery](https://github.com/bcgov/PIMS/wiki/Disaster-Recovery)                           | How to use the database backup and recovery scripts                        |
 
 ### Enterprise Relational Diagram
 
