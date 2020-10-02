@@ -1,8 +1,7 @@
 # Database
 
-The PIMS solution currently uses a MSSQL datasource hosted within a Linux container. This database provides the primary data storage for the API and contains all Property information.
-
-> The design of the database schema will change over the course of the project as each iteration provides additional features and functionality.
+The PIMS solution currently uses a Microsoft SQL Server hosted within a Linux container.
+This database provides the primary data storage for the API and contains all Property information.
 
 ## Platform
 
@@ -21,7 +20,29 @@ The PIMS solution currently uses a MSSQL datasource hosted within a Linux contai
 
 ## Architectural Design
 
-The primary purpose of this datasource is to maintain an inventory of properties (Parcels, Buildings and Projects). Additionally to authorize and associate Users with their respective properties. There are also a number of supporting lists to support the front-end application user experience.
+The primary purpose of this datasource is to maintain an inventory of properties (Parcels, Buildings and Projects).
+User roles and claims are managed by keycloak, but are also contained within this datasource.
+There are also a number of supporting lists to support the front-end application user experience.
+MS SQL Server **Enterprise** edition is being used (this requires a license).
+
+### OpenShift Container Memory Consumption
+
+It has been discovered that under load MS SQL Server will run out of memory within a container that has less than **6 GB** maximum memory.
+A container is configured with a minimum and maximum memory setting.
+The minimum can be as low as you want it (i.e. 100 MB).
+The maximum however must be 6 GB or more.
+Presently MS SQL Server doesn't require more than 1 GB of memory, even under load, but for some reason it still requires the **6 GB** being available.
+
+### Disaster Recovery
+
+The database is backed up daily by a **cron** job service provided by a pod running in each namespace/environment (dev, test, prod).
+This service is fully configurable and also provides a way to adhoc backup, verify and restore.
+
+| Link                                                                                                | Description                                                                |
+| --------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| [DevOps configuration](https://github.com/bcgov/PIMS/blob/dev/openshift/templates/backup/README.md) | How to configure database backup for each environment                      |
+| [Container image](https://github.com/BCDevOps/backup-container)                                     | Detailed information about the database backup container and configuration |
+| [Disaster Recovery](./database/Disaster-Recovery.md)                                                | How to use the database backup and recovery scripts                        |
 
 ### Enterprise Relational Diagram
 
@@ -29,9 +50,12 @@ The primary purpose of this datasource is to maintain an inventory of properties
 
 ## Object Information
 
-As the current primary purpose of the PIMS DB is to manage inventory of properties, the structure revolves around the the two property objects **Parcels** and **Buildings**. A Parcel object represents land, and it can contain many Building objects. Additionally the DB provides a structure to support properties being owned by an **Agency**, so that the appropriate **Users** have authority to manage it.
+As the current primary purpose of the PIMS DB is to manage inventory of properties, the structure revolves around the the two property objects **Parcels** and **Buildings**.
+A Parcel object represents land, and it can contain many Building objects.
+Additionally the DB provides a structure to support properties being owned by an **Agency**, so that the appropriate **Users** have authority to manage it.
 
-Most objects will also include tracking columns to identify when it was created or updated and who created and updated it. Additionally objects will natively provide optimistic concurrency enforcement, which will ensure data is not overwritten in a multi-user concurrent solution.
+Most objects will also include tracking columns to identify when it was created or updated and who created and updated it.
+Additionally objects will natively provide optimistic concurrency enforcement, which will ensure data is not overwritten in a multi-user concurrent solution.
 
 ### Primary Tables
 
