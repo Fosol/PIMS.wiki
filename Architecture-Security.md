@@ -23,14 +23,32 @@ All private keys are maintained in OpenShift with Secrets (see **Hosting**).
 ### Authorization
 
 PIMS uses a Claims based Identity architecture to ensure only appropriate access is provided to data.
+Claims are grouped into Roles, which provide a simple way to assign what a User can perform within PIMS.
+
+#### Roles
+
+Roles provide a way to group users with specific authorization claims.
+This allows the users assigned to the Roles to perform actions within PIMS.
+Each Role is composed of one or more Claims.
+
+| Role | Description | Claims |
+| - | - | - |
+| System Administrator | Manage all users within PIMS. | system-administrator |
+| Agency Administrator | Manage only users within an agency (and sub-agencies). | agency-administrator, project-delete  |
+| Real Estate Manager | Submit properties belonging to their agency (and sub-agencies) to inventory and submit Disposal Projects. | dispose-request, project-add, project-delete, project-edit, project-view, property-edit, property-view, property-delete, property-add, sensitive-view |
+| Real Estate Analyst | Edit properties belonging to their agency (and sub-agencies) in inventory and create Disposal Projects. | project-add, project-delete, project-edit, project-view, property-edit, property-view, property-delete, property-add, sensitive-view|
+| SRES | Access Disposal Projects and edit all properties within inventory. | admin-projects, admin-properties, dispose-approve, project-delete, property-delete |
+
+#### Claims
+
 Claims are managed by Keycloak and implemented within PIMS.
 This means that only specific claims have privileges within PIMS.
 Claims are applied in both the API and the APP to ensure a consistent and secure experience.
 
-| Claim                | Description                                                         |
-| -------------------- | ------------------------------------------------------------------- |
-| system-administrator | Manage all users within PIMS                                        |
-| agency-administrator | Manage only users within user's agency within PIMS                  |
+| Claim                | Description                                                         | Composite Claims |
+| -------------------- | ------------------------------------------------------------------- | - |
+| system-administrator | Manage all users within PIMS                                        | admin-agencies, admin-projects, admin-properties, admin-roles, agency-administrator, project-delete, property-delete |
+| agency-administrator | Manage only users within user's agency within PIMS                  | admin-users, project-add, project-edit, project-vew, property-add, property-edit, property-view, sensitive-view |
 | admin-users          | Manage user accounts within PIMS                                    |
 | admin-roles          | Manager roles within PIMS                                           |
 | admin-properties     | Access to properties in other agencies                              |
