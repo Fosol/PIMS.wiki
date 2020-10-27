@@ -61,6 +61,7 @@ Although any IDE that supports the languages should work.
     ```bash
     make setup
     ```
+
     Or if you want to do this manually.
 
     ```bash
