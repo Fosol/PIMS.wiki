@@ -22,7 +22,7 @@ Although any IDE that supports the languages should work.
 
 4.  Download [Docker Desktop](https://www.docker.com/get-started). Configure Settings:
 
-    - General > "Use WSL 2 based engine" needs to be unchecked
+    - General > "Use WSL 2 based engine": needs to be unchecked
     - Resources > File Sharing: add /path/to/PIMS, click "Apply & Restart" 
 
 5.  Configure Keycloak. This requires logging into Keycloak and updating your `.env` files with the correct client secret.
