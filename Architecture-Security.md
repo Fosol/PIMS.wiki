@@ -38,6 +38,7 @@ Each Role is composed of one or more Claims.
 | Real Estate Manager | Submit properties belonging to their agency (and sub-agencies) to inventory and submit Disposal Projects. | dispose-request, project-add, project-delete, project-edit, project-view, property-edit, property-view, property-delete, property-add, sensitive-view |
 | Real Estate Analyst | Edit properties belonging to their agency (and sub-agencies) in inventory and create Disposal Projects. | project-add, project-delete, project-edit, project-view, property-edit, property-view, property-delete, property-add, sensitive-view|
 | SRES | Access Disposal Projects and edit all properties within inventory. | admin-projects, admin-properties, dispose-approve, project-delete, property-delete |
+| SRES Financial Manager | Access to SPL Report. | reports-view, reports-spl |
 
 #### Claims
 
@@ -64,6 +65,8 @@ Claims are applied in both the API and the APP to ensure a consistent and secure
 | project-add          | Add projects in user's agency or sub-agencies                       |
 | project-edit         | Edit projects in user's agency or sub-agencies                      |
 | project-delete       | Delete projects in user's agency or sub-agencies                    |
+| reports-view         | Ability to see reports menu and access to generic reports           |
+| reports-spl          | Ability to see and use the Surplus Property List report             |
 
 #### Technology
 
