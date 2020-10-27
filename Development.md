@@ -35,7 +35,7 @@ Although any IDE that supports the languages should work.
 
     [http://localhost:8080](http://localhost:8080)
 
-    In Keycloak: Configure > Clients > **pims-service-account**, copy Credentials > Secret and update all your `.env` files with the client secret.
+    In Keycloak: Configure > Clients > **pims-service-account**, copy Credentials > **Secret** and update all your `.env` files with the client secret.
 
     **/backend/api/.env** - `Keycloak__ServiceAccount__Secret={client secret}`
 
