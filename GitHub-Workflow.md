@@ -16,19 +16,19 @@ git clone https://github.com/[username]/PIMS.git
 
 cd PIMS
 
-git remote add upstream https://github.com/bcgov/PIMS.git
+git remote add bcgov https://github.com/bcgov/PIMS.git
 
 # Never push to upstream master!
-git remote set-url --push upstream no_push
+git remote set-url --push bcgov no_push
 
 # Confirm that your remotes make sense:
 git remote -v
 
 # output should be something like:
-origin  https://github.com/[username]/PIMS.git (fetch)
-origin  https://github.com/[username]/PIMS.git (push)
-upstream        https://github.com/bcgov/PIMS.git (fetch)
-upstream        no_push (push)
+my-fork  https://github.com/[username]/PIMS.git (fetch)
+my-fork  https://github.com/[username]/PIMS.git (push)
+bcgov        https://github.com/bcgov/PIMS.git (fetch)
+bcgov        no_push (push)
 ```
 
 :zap: This will prevent accidentally pushing to the main repository.
@@ -38,9 +38,9 @@ upstream        no_push (push)
 First, get your local branches up to date:
 
 ```sh
-git fetch upstream
+git fetch bcgov
 git checkout dev
-git rebase upstream/dev
+git rebase bcgov/dev
 ```
 
 Branch from it:
@@ -58,8 +58,8 @@ with the main repository. This will reduce merge problems.
 
 ```sh
 # While on your myfeature branch
-git fetch upstream
-git rebase upstream/dev
+git fetch bcgov
+git rebase bcgov/dev
 ```
 
 Please don't use **`git pull`** instead of the above **`fetch`** / **`rebase`**. `git pull` does a merge,
@@ -95,14 +95,14 @@ push your branch to your fork on `github.com`:
 ### Push - Using the command line
 
 ```sh
-git push origin myfeature
+git push my-fork myfeature
 ```
 
 ### Push - Using VS Code
 
 * In VS Code open the Source Control view.
 * Click the three-dot menu (`...`)
-* Click `Push to...` and select _origin_.
+* Click `Push to...` and select _my-fork_.
 
 ## 7 Squash your commits before a pull request
 
@@ -121,8 +121,8 @@ rebase](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History),
 which will let you tell git what to do with every commit:
 
 ```sh
-git fetch upstream
-git rebase -i upstream/master
+git fetch bcgov
+git rebase -i bcgov/master
 ```
 
 For mass automated fixups (e.g. automated doc formatting), use one or more
@@ -153,8 +153,8 @@ After your pull request has been merged, you will want to bring those changes in
 ```sh
 # Ensure you are in the dev branch
 git checkout dev
-git fetch upstream
-git rebase upstream/dev
+git fetch bcgov
+git rebase bcgov/dev
 git push
 ```
 
@@ -217,8 +217,8 @@ In case you wish to revert a commit, use the following instructions.
   git checkout -b myrevert
 
   # sync the branch with upstream
-  git fetch upstream
-  git rebase upstream/master
+  git fetch bcgov
+  git rebase bcgov/master
   ```
 
 * If the commit you wish to revert is a:
@@ -239,7 +239,7 @@ In case you wish to revert a commit, use the following instructions.
 * This will create a new commit reverting the changes. Push this new commit to your remote.
 
 ```sh
-git push origin myrevert
+git push my-fork myrevert
 ```
 
 * [Create a Pull Request](#8-create-a-pull-request) using this branch.
