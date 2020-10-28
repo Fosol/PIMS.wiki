@@ -1,6 +1,6 @@
 # GitHub Developer Workflow
 
-This document describes how to work with the GitHub repository.
+This document describes how to work with the GitHub repository. For full set up instructions, see [Development](https://github.com/bcgov/PIMS/wiki/Development)
 
 ## 1 Fork in the cloud
 
