@@ -87,7 +87,7 @@ make help
 | build         | Builds the local containers                                         |
 | up            | Runs the local containers                                           |
 | stop          | Closes the local containers                                         |
-| down          | Closes the local containers                                         |
+| down          | Closes the local containers and removes them                        |
 | restart       | Restart local docker environment                                    |
 | refresh       | Recreates local docker environment                                  |
 | clean         | Removes local containers, images, volumes, etc                      |
