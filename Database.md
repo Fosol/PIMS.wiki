@@ -46,7 +46,7 @@ This service is fully configurable and also provides a way to adhoc backup, veri
 
 ### Enterprise Relational Diagram
 
-![database](images/db-erd.png)
+![database](images/db-erd.svg)
 
 ## Object Information
 
