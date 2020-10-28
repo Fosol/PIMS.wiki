@@ -43,19 +43,12 @@ Although any IDE that supports the languages should work.
 
     **/tools/import/.env** - `Auth__Keycloak__Secret={client secret}`
 
-6.  Update your `hosts` file to include `127.0.0.1 keycloak`
-
-    - This is only required if you want to run the API locally instead of within a container.
-    - Windows: edit file `C:\Windows\System32\drivers\etc\hosts`
-    - Mac: edit file `/private/etc/hosts`
-    - Add the line `127.0.0.1 keycloak` so that the domain name will resolve when running the API locally.
-
-7.  Setup your local development container environment. This will require installing `.NET Core CLI` and the `.NET Core EF CLI`.
+6.  Setup your local development container environment. This will require installing `.NET Core CLI` and the `.NET Core EF CLI`.
 
     - [.NET Core SDK](https://dotnet.microsoft.com/download/dotnet-core/3.1)
     - [EF CLI](https://docs.microsoft.com/en-us/ef/core/miscellaneous/cli/dotnet) (skip `dotnet add package ...` command in set up)
 
-8.   **Seed Data** You will need to request a JSON file that contains properties for the import to work. 
+    **Seed Data** You will need to request a JSON file that contains properties for the import to work. 
     If running Windows, you will need to install `make` (recommended to use git bash when running `make` commands).
 
     ```bash
@@ -76,7 +69,7 @@ Although any IDE that supports the languages should work.
     cd ../../
     ```
 
-8.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
+7.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
 
     For workflow instructions, see [GitHub Workflow](https://github.com/bcgov/PIMS/wiki/GitHub-Workflow).
 
