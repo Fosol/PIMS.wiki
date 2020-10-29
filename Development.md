@@ -13,8 +13,8 @@ Although any IDE that supports the languages should work.
     git clone https://github.com/[username]/bcgov/pims
     ```
 
-3.  Generate the `.env` files required to run the solution.
-    After generating you may want to edit them with appropriate usernames and passwords (if you don't want the defaults).
+3.  Generate the `.env` files required to run the solution. You will be prompted for usernames, pick ones of your choosing. 
+    After generating the files, you may edit the randomly generated password (it's used in multiple `.env` files).
 
     ```bash
     ./scripts/gen-env-files.sh
@@ -31,7 +31,7 @@ Although any IDE that supports the languages should work.
     docker-compose up -d keycloak
     ```
 
-    Login to Keycloak Administration Console with your username and password (look at `/auth/keycloak/.env` for this information).
+    Login to the Keycloak Administration Console with your username and password (found in `/auth/keycloak/.env`).
 
     [http://localhost:8080](http://localhost:8080)
 
@@ -43,19 +43,12 @@ Although any IDE that supports the languages should work.
 
     **/tools/import/.env** - `Auth__Keycloak__Secret={client secret}`
 
-6.  Update your `hosts` file to include `127.0.0.1 keycloak`
-
-    - This is only required if you want to run the API locally instead of within a container.
-    - Windows: edit file `C:\Windows\System32\drivers\etc\hosts`
-    - Mac: edit file `/private/etc/hosts`
-    - Add the line `127.0.0.1 keycloak` so that the domain name will resolve when running the API locally.
-
-7.  Setup your local development container environment. This will require installing `.NET Core CLI` and the `.NET Core EF CLI`.
+6.  Setup your local development container environment. This will require installing `.NET Core CLI` and the `.NET Core EF CLI`.
 
     - [.NET Core SDK](https://dotnet.microsoft.com/download/dotnet-core/3.1)
-    - [EF CLI](https://docs.microsoft.com/en-us/ef/core/miscellaneous/cli/dotnet) (skip `dotnet add package ...` command in set up)
+    - [EF CLI](https://docs.microsoft.com/en-us/ef/core/miscellaneous/cli/dotnet) (skip `dotnet add package ...`, this is already completed)
 
-8.   **Seed Data** You will need to request a JSON file that contains properties for the import to work. 
+    **Seed Data** You will need to request a JSON file that contains properties for the import to work. 
     If running Windows, you will need to install `make` (recommended to use git bash when running `make` commands).
 
     ```bash
@@ -76,7 +69,7 @@ Although any IDE that supports the languages should work.
     cd ../../
     ```
 
-8.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
+7.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
 
     For workflow instructions, see [GitHub Workflow](https://github.com/bcgov/PIMS/wiki/GitHub-Workflow).
 
@@ -93,8 +86,8 @@ make help
 | setup         | Setup local container environment, initialize keycloak and database |
 | build         | Builds the local containers                                         |
 | up            | Runs the local containers                                           |
-| stop          | Closes the local containers                                         |
-| down          | Closes the local containers                                         |
+| stop          | Stops the local containers                                          |
+| down          | Stops the local containers and removes them                         |
 | restart       | Restart local docker environment                                    |
 | refresh       | Recreates local docker environment                                  |
 | clean         | Removes local containers, images, volumes, etc                      |
