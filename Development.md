@@ -32,6 +32,7 @@ Although any IDE that supports the languages should work.
     ```
 
     Login to the Keycloak Administration Console with your username and password (found in `/auth/keycloak/.env`).
+    It can take a moment for it to connect, it may not load right away.
 
     [http://localhost:8080](http://localhost:8080)
 
