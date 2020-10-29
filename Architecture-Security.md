@@ -47,24 +47,24 @@ This means that only specific claims have privileges within PIMS.
 Claims are applied in both the API and the APP to ensure a consistent and secure experience.
 
 | Claim                | Description                                                         | Composite Claims |
-| -------------------- | ------------------------------------------------------------------- | - |
+| -------------------- | ------------------------------------------------------------------- | ---------------- |
 | system-administrator | Manage all users within PIMS                                        | admin-agencies, admin-projects, admin-properties, admin-roles, agency-administrator, project-delete, property-delete |
 | agency-administrator | Manage only users within user's agency within PIMS                  | admin-users, project-add, project-edit, project-vew, property-add, property-edit, property-view, sensitive-view |
 | admin-users          | Manage user accounts within PIMS                                    |
 | admin-roles          | Manager roles within PIMS                                           |
-| admin-properties     | Access to properties in other agencies                              |
-| admin-projects       | Access to projects in other agencies                                |
+| admin-properties     | Access to view/edit/delete properties in other agencies             |
+| admin-projects       | Access to view/edit/delete projects in other agencies               |
 | property-view        | View property in user's agency or sub-agencies                      |
 | property-add         | Add properties to inventory in user's agency or sub-agencies        |
 | property-edit        | Edit properties in user's agency or sub-agencies                    |
-| property-delete      | Delete properties from inventory in user's agency or sub-agencies   |
+| property-delete      | Delete properties from inventory in user's agency or sub-agencies (please note this claim is currently disabled) |
 | sensitive-view       | View sensitive properties within user's agency or sub-agencies      |
 | dispose-request      | Provides the ability to request disposal of properties              |
 | dispose-approve      | Provides the aiblity to approve requests for disposal of properties |
 | project-view         | View projects in user's agency or sub-agencies                      |
 | project-add          | Add projects in user's agency or sub-agencies                       |
 | project-edit         | Edit projects in user's agency or sub-agencies                      |
-| project-delete       | Delete projects in user's agency or sub-agencies                    |
+| project-delete       | Delete projects in user's agency or sub-agencies (please note this claim is currently disabled) |
 | reports-view         | Ability to see reports menu and access to generic reports           |
 | reports-spl          | Ability to see and use the Surplus Property List report             |
 
