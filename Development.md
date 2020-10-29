@@ -91,9 +91,16 @@ make help
 | restart       | Restart local docker environment                                    |
 | refresh       | Recreates local docker environment                                  |
 | clean         | Removes local containers, images, volumes, etc                      |
+| npm-clean     | Removes local containers, images, volumes for frontend              |
+| npm-refresh   | Cleans and rebuilds the frontend to handle npm changes              |
+| db-migrations | Display a list of the database migrations                           |
+| db-add        | Create and add a new database migration (n={migration})             |
 | db-update     | Update the database with the latest migration                       |
+| db-rollback   | Rollback the specified database migration (n={migration})           |
+| db-remove     | Remove the last database migration files                            |
 | db-clean      | Re-creates an empty docker database - ready for seeding             |
 | db-refresh    | Refreshes the docker database                                       |
+| db-drop       | Drop the database                                                   |
 | db-seed       | Imports a JSON file of properties into PIMS                         |
 | keycloak-sync | Syncs accounts with Keycloak and PIMS                               |
 | server-run    | Starts local server containers                                      |
