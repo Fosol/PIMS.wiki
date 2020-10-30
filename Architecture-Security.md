@@ -64,7 +64,7 @@ Claims are applied in both the API and the APP to ensure a consistent and secure
 | project-view         | View projects in user's agency or sub-agencies                      |
 | project-add          | Add projects in user's agency or sub-agencies                       |
 | project-edit         | Edit projects in user's agency or sub-agencies                      |
-| project-delete       | Delete projects in user's agency or sub-agencies (please note this claim is currently disabled) |
+| project-delete       | Delete projects in user's agency or sub-agencies.  A project can only be deleted while it is in draft status. |
 | reports-view         | Ability to see reports menu and access to generic reports           |
 | reports-spl          | Ability to see and use the Surplus Property List report             |
 
