@@ -32,6 +32,7 @@ Although any IDE that supports the languages should work.
     ```
 
     Login to the Keycloak Administration Console with your username and password (found in `/auth/keycloak/.env`).
+    It can take a moment for it to connect, it may not load right away.
 
     [http://localhost:8080](http://localhost:8080)
 
@@ -50,6 +51,7 @@ Although any IDE that supports the languages should work.
 
     **Seed Data** You will need to request a JSON file that contains properties for the import to work. 
     If running Windows, you will need to install `make` (recommended to use git bash when running `make` commands).
+    [Here](https://stat545.com/make-windows.html) is a tutorial for installing make and updating your PATH.
 
     ```bash
     make setup
