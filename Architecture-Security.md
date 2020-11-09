@@ -188,7 +188,7 @@ Claims are applied to authenticated users through the application of roles.
 #### 6.14 Application & Web Development & Deployment
 
 PIMS has been designed and developed with the latest stable released software, frameworks and tools (.NET Core 3.1, React 16.12.0, MS SQL Server 2019).
-GitHub provides regular scans for vunerabilities found within dependencies and submits regular Pull Requests (PR).
+GitHub and Snyk provides regular scans for vunerabilities found within dependencies and submits regular Pull Requests (PR).
 During development every effort is made to upgrade and maintain dependency with tight versioning controls.
 
 #### Known Weakness
