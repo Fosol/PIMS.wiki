@@ -38,10 +38,10 @@ The PIMS technical architecture stack continues to grow as features and enhancem
 
 ## Overview
 
-| Subject                                                            | Description                                                   |
+| Subject                                                          | Description                                                   |
 | ---------------------------------------------------------------- | ------------------------------------------------------------- |
 | [Start Developing](Development)                                  | How to get your local environment setup and start development |
-| [GitHub Workflow](GitHub-Workflow)                               | How we use git and GitHub                                   |
+| [GitHub Workflow](GitHub-Workflow)                               | How we use git and GitHub                                     |
 | [Architecture](Architecture)                                     | PIMS architecture design information                          |
 | [Security](Architecture-Security)                                | PIMS security information                                     |
 | [Database](Database)                                             | PIMS database design information                              |
@@ -51,13 +51,14 @@ The PIMS technical architecture stack continues to grow as features and enhancem
 | [OpenShift](https://github.com/bcgov/PIMS/tree/master/openshift) | OpenShift documentation                                       |
 | [DevOps CI/CD](DevOps)                                           | DevOps documentation                                          |
 | [Code Quality](Code-Quality)                                     | Code Quality information                                      |
+| [Transition Plan](TransitionPlan)                                | Transition Plan and Roadmap                                   |
 | [Versions](Versions)                                             | Version information                                           |
 
 ## Features
 
 There are many features within PIMS, however there are a few that should be highlighted as they have been designed in a generic way so that they can be extended in the future.
 
-| Name                                    | Description                                  |
+| Name                                     | Description                                  |
 | ---------------------------------------- | -------------------------------------------- |
 | [Light Workflow Engine](Workflow-Engine) | Workflow architecture design information     |
 | [Notifications](Notifications)           | Notification architecture design information |
@@ -67,7 +68,7 @@ There are many features within PIMS, however there are a few that should be high
 Presently there are a few custom built tools to help with development.
 Both the **Converter** and **Importer** tools are generic and can be used outside of PIMS.
 
-| Name                          | Description                                       |
+| Name                           | Description                                       |
 | ------------------------------ | ------------------------------------------------- |
 | [Converter](Converter)         | Converter Excel Worksheets into JSON              |
 | [Importer](Importer)           | Parse JSON files and send them to an API endpoint |
@@ -77,16 +78,16 @@ Both the **Converter** and **Importer** tools are generic and can be used outsid
 
 In an effort to improve supporting PIMS, watching performance and logs, the following tools have been implemented.
 
-| Name | Description |
-| ---- | ----------- |
+| Name                   | Description                                                                                    |
+| ---------------------- | ---------------------------------------------------------------------------------------------- |
 | [Performance](Grafana) | Monitor the performance of the whole solution in all environments with Prometheus and Grafana. |
-| [Logging](Kibana) | Monitor all logs from the whole solution in all environments with Elasticsearch and Kibana. |
+| [Logging](Kibana)      | Monitor all logs from the whole solution in all environments with Elasticsearch and Kibana.    |
 
 ## SRES Workflow Process Documentation
 
 PIMS presently has two primary core goals, a single source of property inventory and a project workflow process to support **SRES** in adhering to policy when disposing properties.
 
-| Name                                                                       | Description                                |
+| Name                                                                        | Description                                |
 | --------------------------------------------------------------------------- | ------------------------------------------ |
 | [Submit Surplus Property Process Project](Workflow-Submit-Disposal)         | SRES Workflow to submit a disposal project |
 | [Assess Surplus Property Process Project Request](Workflow-Assess-Disposal) | SRES Workflow to assess a disposal project |
@@ -142,7 +143,7 @@ There are a number of tools used to develop and analyze the PIMS project.
 |  <img src="./images/logo-keycloak.png" width="25">   | [Keycloak - DEV](https://sso-dev.pathfinder.gov.bc.ca/auth/realms/xz0xtue5/protocol/openid-connect/auth?client_id=security-admin-console&redirect_uri=https%3A%2F%2Fsso-dev.pathfinder.gov.bc.ca%2Fauth%2Fadmin%2Fxz0xtue5%2Fconsole%2F&state=a8bc8e3c-bb40-4dd5-a5a8-2dd74b44df3b&response_mode=fragment&response_type=code&scope=openid&nonce=87068b23-6edd-4654-8625-55a9dc2e7c42)    | Keycloak is an open source software product to allow single sign-on with Identity Management and Access Management aimed at modern applications and services.                                                                                                                             |
 |  <img src="./images/logo-keycloak.png" width="25">   | [Keycloak - TEST](https://sso-test.pathfinder.gov.bc.ca/auth/realms/xz0xtue5/protocol/openid-connect/auth?client_id=security-admin-console&redirect_uri=https%3A%2F%2Fsso-test.pathfinder.gov.bc.ca%2Fauth%2Fadmin%2Fxz0xtue5%2Fconsole%2F&state=bb712666-eb33-49ae-825b-bb5da481cb36&response_mode=fragment&response_type=code&scope=openid&nonce=e7a871ad-d8e0-4a40-bf83-9247e87964bf) | Keycloak is an open source software product to allow single sign-on with Identity Management and Access Management aimed at modern applications and services.                                                                                                                             |
 |  <img src="./images/logo-keycloak.png" width="25">   | [Keycloak - PROD](https://sso.pathfinder.gov.bc.ca/auth/realms/xz0xtue5/protocol/openid-connect/auth?client_id=security-admin-console&redirect_uri=https%3A%2F%2Fsso.pathfinder.gov.bc.ca%2Fauth%2Fadmin%2Fxz0xtue5%2Fconsole%2F&state=58f4e8fa-626a-48b1-a304-929943a8382b&response_mode=fragment&response_type=code&scope=openid&nonce=87680620-9e91-45fd-8741-a635f96ffa9b)           | Keycloak is an open source software product to allow single sign-on with Identity Management and Access Management aimed at modern applications and services.                                                                                                                             |
-| <img src="./images/prometheus.svg" width="25"> | [Prometheus](https://prometheus.io/) | Prometheus is an open-source systems monitoring and alerting toolkit. |
-| <img src="./images/grafana.svg" width="25"> | [Grafana](https://grafana.com/oss/) | Grafana allows you to query, visualise, alert on and understand your metrics no matter where they are stored.  Create, explore, and share dashboards with your team and foster a data driven culture. |
-| <img src="./images/elasticsearch.svg" width="25"> | [Elasticsearch](https://www.elastic.co/elasticsearch/) | Elasticsearch is a distributed, RESTful search and analytics engine capable of addressing a growing number of use cases. As the heart of the Elastic Stack, it centrally stores your data for lightning fast search, fine‑tuned relevancy, and powerful analytics that scale with ease. |
-| <img src="./images/kibana.svg" width="25"> | [Kibana](https://www.elastic.co/kibana) | Kibana is a free and open user interface that lets you visualize your Elasticsearch data and navigate the Elastic Stack. Do anything from tracking query load to understanding the way requests flow through your apps. |
+|    <img src="./images/prometheus.svg" width="25">    | [Prometheus](https://prometheus.io/)                                                                                                                                                                                                                                                                                                                                                     | Prometheus is an open-source systems monitoring and alerting toolkit.                                                                                                                                                                                                                     |
+|     <img src="./images/grafana.svg" width="25">      | [Grafana](https://grafana.com/oss/)                                                                                                                                                                                                                                                                                                                                                      | Grafana allows you to query, visualise, alert on and understand your metrics no matter where they are stored. Create, explore, and share dashboards with your team and foster a data driven culture.                                                                                      |
+|  <img src="./images/elasticsearch.svg" width="25">   | [Elasticsearch](https://www.elastic.co/elasticsearch/)                                                                                                                                                                                                                                                                                                                                   | Elasticsearch is a distributed, RESTful search and analytics engine capable of addressing a growing number of use cases. As the heart of the Elastic Stack, it centrally stores your data for lightning fast search, fine‑tuned relevancy, and powerful analytics that scale with ease.   |
+|      <img src="./images/kibana.svg" width="25">      | [Kibana](https://www.elastic.co/kibana)                                                                                                                                                                                                                                                                                                                                                  | Kibana is a free and open user interface that lets you visualize your Elasticsearch data and navigate the Elastic Stack. Do anything from tracking query load to understanding the way requests flow through your apps.                                                                   |
