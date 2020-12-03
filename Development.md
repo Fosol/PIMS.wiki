@@ -3,6 +3,26 @@
 Development is currently supported through the use of Docker containers, and or local development with VS Code and Visual Studio 2019.
 Although any IDE that supports the languages should work.
 
+## Computer Setup
+
+Install the following applications.
+
+- [VS Code](https://code.visualstudio.com/download)
+- [Docker Desktop](https://www.docker.com/get-started)
+- [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+- [.NET Core SDK](https://dotnet.microsoft.com/download/dotnet-core/3.1) or version 5 (they are backward compatible)
+- [EF CLI](https://docs.microsoft.com/en-us/ef/core/miscellaneous/cli/dotnet) (skip `dotnet add package ...`, this is already completed)
+
+### Windows
+
+- [GitBash](https://git-scm.com/)
+- [chocolately](https://docs.chocolatey.org/en-us/choco/setup).
+- **make** with command `choco install make --version=3.81`
+
+### MacOS
+
+- `coreutils`.  You can do this with the following **Homebrew** command `brew install coreutils`. 
+
 ## Initial Setup
 
 1.  Create a fork of the repository [https://github.com/bcgov/pims](https://github.com/bcgov/pims).
@@ -20,7 +40,7 @@ Although any IDE that supports the languages should work.
     ./scripts/gen-env-files.sh
     ```
 
-4.  Download [Docker Desktop](https://www.docker.com/get-started). Configure Settings:
+4.  Configure **Docker Desktop**
 
     - General > "Use WSL 2 based engine": needs to be unchecked
     - Resources > File Sharing: add /path/to/PIMS, click "Apply & Restart" 
@@ -45,9 +65,6 @@ Although any IDE that supports the languages should work.
     **/tools/import/.env** - `Auth__Keycloak__Secret={client secret}`
 
 6.  Setup your local development container environment. This will require installing `.NET Core CLI` and the `.NET Core EF CLI`.
-
-    - [.NET Core SDK](https://dotnet.microsoft.com/download/dotnet-core/3.1)
-    - [EF CLI](https://docs.microsoft.com/en-us/ef/core/miscellaneous/cli/dotnet) (skip `dotnet add package ...`, this is already completed)
 
     **Seed Data** You will need to request a JSON file that contains properties for the import to work. 
     If running Windows, you will need to install `make` (recommended to use git bash when running `make` commands).
