@@ -89,7 +89,7 @@ Install the following applications.
 
 7.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
 
-    For workflow instructions, see [GitHub Workflow](https://github.com/bcgov/PIMS/wiki/GitHub-Workflow).
+    For git developer workflow instructions, see [GitHub Workflow](https://github.com/bcgov/PIMS/wiki/GitHub-Workflow).
 
 ## Make Scripts
 
