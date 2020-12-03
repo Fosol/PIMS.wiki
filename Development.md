@@ -15,9 +15,9 @@ Install the following applications.
 
 ### Windows
 
-- [GitBash](https://git-scm.com/)
+- [GitBash](https://git-scm.com/) (recommended to use git bash when running `make` commands).
 - [chocolately](https://docs.chocolatey.org/en-us/choco/setup).
-- **make** with command `choco install make --version=3.81`
+- **make** with command `choco install make --version=3.81`.  Tutorial [Here](https://stat545.com/make-windows.html) for installing **make** and updating your PATH.
 
 ### MacOS
 
@@ -68,8 +68,6 @@ Install the following applications.
 6.  Setup your local development container environment. This will require installing `.NET Core CLI` and the `.NET Core EF CLI`.
 
     **Seed Data** You will need to request a JSON file that contains properties for the import to work. 
-    If running Windows, you will need to install `make` (recommended to use git bash when running `make` commands).
-    [Here](https://stat545.com/make-windows.html) is a tutorial for installing make and updating your PATH.
 
     ```bash
     make setup
