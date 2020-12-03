@@ -21,7 +21,8 @@ Install the following applications.
 
 ### MacOS
 
-- `coreutils`.  You can do this with the following **Homebrew** command `brew install coreutils`. 
+- [Homebrew](https://brew.sh/)
+- **coreutils** with command `brew install coreutils`. 
 
 ## Initial Setup
 
