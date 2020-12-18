@@ -18,5 +18,5 @@ Each milestone represents a core subject area that is required to support PIMS. 
 
 ## Additional Information
 
-- [Subject Areas](./transition/Subjects.md)
-- [Training](./transition/Training.md)
+- [Subject Areas](./transition/Subjects)
+- [Training](./transition/Training)
