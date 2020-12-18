@@ -2,19 +2,22 @@
 
 The training milestones are not strictly in sequential order, although those that are earlier provide the basis for much of the following. Infrastructure and DevOps are part of development and support throughout, and an understanding of them is required to a certain degree from the beginning. However once they are setup (as they are) they generally run in the background and require little deliberate interaction.
 
+x = Covered
+- = Introduced
+
 | Milestone            | Topics                                                                            | Covered |
 | -------------------- | --------------------------------------------------------------------------------- | :-----: |
 | Local Environments   | Setup Docker, Docker-Compose, Git, Tooling, Testing, Configuration, Pull Requests |         |
 |                      | Docker                                                                            |    x    |
 |                      | Docker-Compose                                                                    |    x    |
 |                      | Docker Desktop                                                                    |    x    |
-|                      | Git                                                                               |         |
+|                      | Git                                                                               |    x     |
 |                      | Makefile                                                                          |    -    |
 |                      | Configuration                                                                     |    -    |
-|                      | Pull Requests                                                                     |    -    |
+|                      | Pull Requests                                                                     |    x    |
 |                      | VS Code                                                                           |    -    |
 |                      | Visual Studio                                                                     |    -    |
-|                      | Postman                                                                           |         |
+|                      | Postman                                                                           |    -     |
 |                      | Entity Framework SDK, CLI, EF                                                     |         |
 |                      | Node, Node Version Manager (nvm), Node Package Manager (npm)                      |         |
 |                      | Rocket.Chat                                                                       |    -    |
