@@ -2,8 +2,7 @@
 
 The training milestones are not strictly in sequential order, although those that are earlier provide the basis for much of the following. Infrastructure and DevOps are part of development and support throughout, and an understanding of them is required to a certain degree from the beginning. However once they are setup (as they are) they generally run in the background and require little deliberate interaction.
 
-x = Covered
-- = Introduced
+x = Covered, \- = Introduced
 
 | Milestone            | Topics                                                                            | Covered |
 | -------------------- | --------------------------------------------------------------------------------- | :-----: |
