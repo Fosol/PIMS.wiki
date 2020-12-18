@@ -3,6 +3,27 @@
 Development is currently supported through the use of Docker containers, and or local development with VS Code and Visual Studio 2019.
 Although any IDE that supports the languages should work.
 
+## Computer Setup
+
+Install the following applications.
+
+- [VS Code](https://code.visualstudio.com/download)
+- [Docker Desktop](https://www.docker.com/get-started)
+- [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+- [.NET Core SDK](https://dotnet.microsoft.com/download/dotnet-core/3.1) or version 5 (they are backward compatible)
+- [EF CLI](https://docs.microsoft.com/en-us/ef/core/miscellaneous/cli/dotnet) (skip `dotnet add package ...`, this is already completed)
+
+### Windows
+
+- [GitBash](https://git-scm.com/) (recommended to use git bash when running `make` commands).
+- [chocolately](https://docs.chocolatey.org/en-us/choco/setup).
+- **make** with command `choco install make --version=3.81`.  Tutorial [Here](https://stat545.com/make-windows.html) for installing **make** and updating your PATH.
+
+### MacOS
+
+- [Homebrew](https://brew.sh/)
+- **coreutils** with command `brew install coreutils`. 
+
 ## Initial Setup
 
 1.  Create a fork of the repository [https://github.com/bcgov/pims](https://github.com/bcgov/pims).
@@ -20,7 +41,7 @@ Although any IDE that supports the languages should work.
     ./scripts/gen-env-files.sh
     ```
 
-4.  Download [Docker Desktop](https://www.docker.com/get-started). Configure Settings:
+4.  Configure **Docker Desktop**
 
     - General > "Use WSL 2 based engine": needs to be unchecked
     - Resources > File Sharing: add /path/to/PIMS, click "Apply & Restart" 
@@ -46,12 +67,7 @@ Although any IDE that supports the languages should work.
 
 6.  Setup your local development container environment. This will require installing `.NET Core CLI` and the `.NET Core EF CLI`.
 
-    - [.NET Core SDK](https://dotnet.microsoft.com/download/dotnet-core/3.1)
-    - [EF CLI](https://docs.microsoft.com/en-us/ef/core/miscellaneous/cli/dotnet) (skip `dotnet add package ...`, this is already completed)
-
     **Seed Data** You will need to request a JSON file that contains properties for the import to work. 
-    If running Windows, you will need to install `make` (recommended to use git bash when running `make` commands).
-    [Here](https://stat545.com/make-windows.html) is a tutorial for installing make and updating your PATH.
 
     ```bash
     make setup
@@ -73,7 +89,7 @@ Although any IDE that supports the languages should work.
 
 7.  Once running you can now start using the solution - [http://localhost:3000](http://localhost:3000)
 
-    For workflow instructions, see [GitHub Workflow](https://github.com/bcgov/PIMS/wiki/GitHub-Workflow).
+    For git developer workflow instructions, see [GitHub Workflow](https://github.com/bcgov/PIMS/wiki/GitHub-Workflow).
 
 ## Make Scripts
 
