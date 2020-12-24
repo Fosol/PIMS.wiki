@@ -33,13 +33,13 @@ x = Covered, \- = Introduced
 |                      | Light Workflow Engine                                                             |         |
 |                      | Notifications                                                                     |         |
 | Frontend development | Web application provides the user interface to the PIMS solution                  |         |
-|                      | Container                                                                         |    -    |
-|                      | Configuration                                                                     |    -    |
-|                      | Dependencies                                                                      |         |
-|                      | Run Locally (debug)                                                               |         |
-|                      | Node Package Manager (npm)                                                        |         |
-|                      | Typescript                                                                        |         |
-|                      | React                                                                             |         |
+|                      | Container                                                                         |    X    |
+|                      | Configuration                                                                     |    X    |
+|                      | Dependencies                                                                      |    X    |
+|                      | Run Locally (debug)                                                               |    X    |
+|                      | Node Package Manager (npm)                                                        |    X    |
+|                      | Typescript                                                                        |    X    |
+|                      | React                                                                             |    -    |
 |                      | Functional Programming (Hooks)                                                    |         |
 |                      | Redux                                                                             |         |
 |                      | Formik                                                                            |         |
