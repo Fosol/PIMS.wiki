@@ -246,4 +246,4 @@ git push my-fork myrevert
 
 ### Attribution
 
-This page heavily borrowed from the [kubernetes.io](https://github.com/kubernetes/community/blob/master/contributors/guide/github-workflow) project.
+This page heavily borrowed from the [kubernetes.io](https://github.com/kubernetes/community/blob/master/contributors/guide/github-workflow.md) project.
