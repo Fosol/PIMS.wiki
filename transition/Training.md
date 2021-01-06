@@ -10,13 +10,13 @@ x = Covered, \- = Introduced
 |                      | Docker                                                                            |    x    |
 |                      | Docker-Compose                                                                    |    x    |
 |                      | Docker Desktop                                                                    |    x    |
-|                      | Git                                                                               |    x     |
+|                      | Git                                                                               |    x    |
 |                      | Makefile                                                                          |    -    |
 |                      | Configuration                                                                     |    -    |
 |                      | Pull Requests                                                                     |    x    |
 |                      | VS Code                                                                           |    -    |
 |                      | Visual Studio                                                                     |    -    |
-|                      | Postman                                                                           |    -     |
+|                      | Postman                                                                           |    x    |
 |                      | Entity Framework SDK, CLI, EF                                                     |         |
 |                      | Node, Node Version Manager (nvm), Node Package Manager (npm)                      |         |
 |                      | Rocket.Chat                                                                       |    -    |
@@ -29,16 +29,16 @@ x = Covered, \- = Introduced
 |                      | Enhanced Referral Process (ERP)                                                   |         |
 |                      | Exemption                                                                         |         |
 |                      | Surplus Property List (SPL)                                                       |         |
-|                      | SPL Reporting                                                                     |         |
+|                      | SPL Reporting                                                                     |    -    |
 |                      | Light Workflow Engine                                                             |         |
 |                      | Notifications                                                                     |         |
 | Frontend development | Web application provides the user interface to the PIMS solution                  |         |
-|                      | Container                                                                         |    X    |
-|                      | Configuration                                                                     |    X    |
-|                      | Dependencies                                                                      |    X    |
-|                      | Run Locally (debug)                                                               |    X    |
-|                      | Node Package Manager (npm)                                                        |    X    |
-|                      | Typescript                                                                        |    X    |
+|                      | Container                                                                         |    x    |
+|                      | Configuration                                                                     |    x    |
+|                      | Dependencies                                                                      |    x    |
+|                      | Run Locally (debug)                                                               |    x    |
+|                      | Node Package Manager (npm)                                                        |    x    |
+|                      | Typescript                                                                        |    x    |
 |                      | React                                                                             |    -    |
 |                      | Functional Programming (Hooks)                                                    |         |
 |                      | Redux                                                                             |         |
@@ -46,8 +46,8 @@ x = Covered, \- = Introduced
 |                      | Leaflet                                                                           |         |
 |                      | Styled Components                                                                 |         |
 |                      | Unit Tests                                                                        |         |
-|                      | Authentication                                                                    |         |
-|                      | Authorization                                                                     |         |
+|                      | Authentication                                                                    |    -    |
+|                      | Authorization                                                                     |    -    |
 | Backend development  | OpenAPI, RESTful services provide the backbone of the PIMS solution               |         |
 |                      | Container                                                                         |    -    |
 |                      | Configuration                                                                     |    -    |
@@ -57,11 +57,11 @@ x = Covered, \- = Introduced
 |                      | Dependency Injection (DI)                                                         |         |
 |                      | API                                                                               |         |
 |                      | MVC                                                                               |         |
-|                      | Swagger                                                                           |    -    |
+|                      | Swagger                                                                           |    x    |
 |                      | DAL                                                                               |         |
 |                      | CHES                                                                              |         |
 |                      | Geocoder                                                                          |         |
-|                      | Keycloak                                                                          |    -    |
+|                      | Keycloak                                                                          |    x    |
 |                      | Entity Framework                                                                  |         |
 |                      | LINQ                                                                              |         |
 |                      | DB Migrations                                                                     |    -    |
@@ -69,8 +69,8 @@ x = Covered, \- = Introduced
 |                      | Unit Tests                                                                        |    x    |
 |                      | Database (SQL Server)                                                             |         |
 |                      | Optimistic Concurrency                                                            |         |
-|                      | Authentication                                                                    |         |
-|                      | Authorization                                                                     |         |
+|                      | Authentication                                                                    |    x    |
+|                      | Authorization                                                                     |    x    |
 |                      | Logging                                                                           |         |
 |                      | GIS                                                                               |         |
 | Infrastructure       | Cloud based tools and infrastructure.                                             |         |
@@ -92,7 +92,7 @@ x = Covered, \- = Introduced
 |                      | Monitoring                                                                        |         |
 |                      | Kibana                                                                            |         |
 |                      | Grafana                                                                           |         |
-|                      | Keycloak                                                                          |         |
+|                      | Keycloak                                                                          |    -    |
 | DevOps               | DevOps tools, pipelines and processes.                                            |         |
 |                      | GitHub - Pull Requests                                                            |    -    |
 |                      | Jenkins                                                                           |         |
