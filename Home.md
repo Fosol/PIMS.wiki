@@ -7,6 +7,7 @@
 [![codecov](https://codecov.io/gh/bcgov/PIMS/branch/master/graph/badge.svg)](https://codecov.io/gh/bcgov/PIMS)
 
 ![Uptime Robot status](https://img.shields.io/uptimerobot/status/m785642034-52dfb03d1b68bef84fbaa1f1)
+[![img](https://img.shields.io/badge/Lifecycle-Stable-97ca00)](https://github.com/bcgov/repomountie/blob/master/doc/lifecycle-badges.md)
 
 The PIMS solution will provide a geo-spatial inventory of properties to assist Strategic Real Estate Services branch of Real Property Division to manage and oversee the disposal of assets surplus to government, optimize the benefits to the government and citizens of BC related to the management of public real estate assets, and be a trusted source for accurate information for Government owned titled property.
 
