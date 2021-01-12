@@ -23,15 +23,15 @@ x = Covered, \- = Introduced
 |                      | Web Resources                                                                     |         |
 | PIMS Solution        | The purpose of the solution and the user experience                               |         |
 |                      | Map                                                                               |    x    |
-|                      | Inventory                                                                         |    -    |
-|                      | Disposal Projects                                                                 |         |
-|                      | Surplus Property Program (SPP)                                                    |         |
-|                      | Enhanced Referral Process (ERP)                                                   |         |
-|                      | Exemption                                                                         |         |
-|                      | Surplus Property List (SPL)                                                       |         |
+|                      | Inventory                                                                         |    x    |
+|                      | Disposal Projects                                                                 |    x    |
+|                      | Surplus Property Program (SPP)                                                    |    x    |
+|                      | Enhanced Referral Process (ERP)                                                   |    x    |
+|                      | Exemption                                                                         |    -    |
+|                      | Surplus Property List (SPL)                                                       |    x    |
 |                      | SPL Reporting                                                                     |    -    |
-|                      | Light Workflow Engine                                                             |         |
-|                      | Notifications                                                                     |         |
+|                      | Light Workflow Engine                                                             |    x    |
+|                      | Notifications                                                                     |    x    |
 | Frontend development | Web application provides the user interface to the PIMS solution                  |         |
 |                      | Container                                                                         |    x    |
 |                      | Configuration                                                                     |    x    |
@@ -55,12 +55,12 @@ x = Covered, \- = Introduced
 |                      | Run Locally (debug)                                                               |    -    |
 |                      | NuGet Packages                                                                    |         |
 |                      | Dependency Injection (DI)                                                         |         |
-|                      | API                                                                               |         |
+|                      | API                                                                               |    -    |
 |                      | MVC                                                                               |         |
 |                      | Swagger                                                                           |    x    |
 |                      | DAL                                                                               |         |
-|                      | CHES                                                                              |         |
-|                      | Geocoder                                                                          |         |
+|                      | CHES                                                                              |    -    |
+|                      | Geocoder                                                                          |    -    |
 |                      | Keycloak                                                                          |    x    |
 |                      | Entity Framework                                                                  |         |
 |                      | LINQ                                                                              |         |
@@ -80,13 +80,13 @@ x = Covered, \- = Introduced
 |                      | OpenShift - Projects/Namespaces (tools, dev, test, prod)                          |         |
 |                      | OpenShift - Build Configuration                                                   |         |
 |                      | OpenShift - Deploy Configuration                                                  |         |
-|                      | OpenShift - Secrets                                                               |         |
-|                      | OpenShift - Config Maps                                                           |         |
+|                      | OpenShift - Secrets                                                               |    -    |
+|                      | OpenShift - Config Maps                                                           |    -    |
 |                      | OpenShift - Routes                                                                |         |
 |                      | OpenShift - CLI                                                                   |         |
 |                      | OpenShift - Pods                                                                  |         |
-|                      | Common Hosted Email Service (CHES)                                                |         |
-|                      | Geocoder                                                                          |         |
+|                      | Common Hosted Email Service (CHES)                                                |    -    |
+|                      | Geocoder                                                                          |    -    |
 |                      | SQL Server                                                                        |         |
 |                      | Database Backup                                                                   |         |
 |                      | Monitoring                                                                        |         |
