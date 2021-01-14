@@ -11,16 +11,16 @@ x = Covered, \- = Introduced
 |                      | Docker-Compose                                                                    |    x    |
 |                      | Docker Desktop                                                                    |    x    |
 |                      | Git                                                                               |    x    |
-|                      | Makefile                                                                          |    -    |
-|                      | Configuration                                                                     |    -    |
+|                      | Makefile                                                                          |    x    |
+|                      | Configuration                                                                     |    x    |
 |                      | Pull Requests                                                                     |    x    |
-|                      | VS Code                                                                           |    -    |
-|                      | Visual Studio                                                                     |    -    |
+|                      | VS Code                                                                           |    x    |
+|                      | Visual Studio                                                                     |    x    |
 |                      | Postman                                                                           |    x    |
 |                      | Entity Framework SDK, CLI, EF                                                     |         |
-|                      | Node, Node Version Manager (nvm), Node Package Manager (npm)                      |         |
+|                      | Node, Node Version Manager (nvm), Node Package Manager (npm)                      |    -    |
 |                      | Rocket.Chat                                                                       |    -    |
-|                      | Web Resources                                                                     |         |
+|                      | Web Resources                                                                     |    -    |
 | PIMS Solution        | The purpose of the solution and the user experience                               |         |
 |                      | Map                                                                               |    x    |
 |                      | Inventory                                                                         |    x    |
@@ -45,7 +45,7 @@ x = Covered, \- = Introduced
 |                      | Formik                                                                            |         |
 |                      | Leaflet                                                                           |         |
 |                      | Styled Components                                                                 |         |
-|                      | Unit Tests                                                                        |         |
+|                      | Unit Tests                                                                        |    -    |
 |                      | Authentication                                                                    |    -    |
 |                      | Authorization                                                                     |    -    |
 | Backend development  | OpenAPI, RESTful services provide the backbone of the PIMS solution               |         |
@@ -54,11 +54,11 @@ x = Covered, \- = Introduced
 |                      | Dependencies                                                                      |         |
 |                      | Run Locally (debug)                                                               |    -    |
 |                      | NuGet Packages                                                                    |         |
-|                      | Dependency Injection (DI)                                                         |         |
+|                      | Dependency Injection (DI)                                                         |    -    |
 |                      | API                                                                               |    -    |
 |                      | MVC                                                                               |         |
 |                      | Swagger                                                                           |    x    |
-|                      | DAL                                                                               |         |
+|                      | DAL                                                                               |    -    |
 |                      | CHES                                                                              |    -    |
 |                      | Geocoder                                                                          |    -    |
 |                      | Keycloak                                                                          |    x    |
@@ -67,7 +67,7 @@ x = Covered, \- = Introduced
 |                      | DB Migrations                                                                     |    -    |
 |                      | Mapster                                                                           |         |
 |                      | Unit Tests                                                                        |    x    |
-|                      | Database (SQL Server)                                                             |         |
+|                      | Database (SQL Server)                                                             |    -    |
 |                      | Optimistic Concurrency                                                            |         |
 |                      | Authentication                                                                    |    x    |
 |                      | Authorization                                                                     |    x    |
