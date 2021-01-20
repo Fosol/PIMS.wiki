@@ -49,16 +49,16 @@ x = Covered, \- = Introduced
 |                      | Authentication                                                                    |    -    |
 |                      | Authorization                                                                     |    -    |
 | Backend development  | OpenAPI, RESTful services provide the backbone of the PIMS solution               |         |
-|                      | Container                                                                         |    -    |
-|                      | Configuration                                                                     |    -    |
-|                      | Dependencies                                                                      |         |
-|                      | Run Locally (debug)                                                               |    -    |
-|                      | NuGet Packages                                                                    |         |
-|                      | Dependency Injection (DI)                                                         |    -    |
-|                      | API                                                                               |    -    |
-|                      | MVC                                                                               |         |
+|                      | Container                                                                         |    x    |
+|                      | Configuration                                                                     |    x    |
+|                      | Dependencies                                                                      |    x    |
+|                      | Run Locally (debug)                                                               |    x    |
+|                      | NuGet Packages                                                                    |    x    |
+|                      | Dependency Injection (DI)                                                         |    x    |
+|                      | API                                                                               |    x    |
+|                      | MVC                                                                               |    x    |
 |                      | Swagger                                                                           |    x    |
-|                      | DAL                                                                               |    -    |
+|                      | DAL                                                                               |    x    |
 |                      | CHES                                                                              |    -    |
 |                      | Geocoder                                                                          |    -    |
 |                      | Keycloak                                                                          |    x    |
