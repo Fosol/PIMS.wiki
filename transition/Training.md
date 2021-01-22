@@ -17,7 +17,7 @@ x = Covered, \- = Introduced
 |                      | VS Code                                                                           |    x    |
 |                      | Visual Studio                                                                     |    x    |
 |                      | Postman                                                                           |    x    |
-|                      | Entity Framework SDK, CLI, EF                                                     |         |
+|                      | Entity Framework SDK, CLI, EF                                                     |    x    |
 |                      | Node, Node Version Manager (nvm), Node Package Manager (npm)                      |    -    |
 |                      | Rocket.Chat                                                                       |    -    |
 |                      | Web Resources                                                                     |    -    |
@@ -62,9 +62,9 @@ x = Covered, \- = Introduced
 |                      | CHES                                                                              |    -    |
 |                      | Geocoder                                                                          |    -    |
 |                      | Keycloak                                                                          |    x    |
-|                      | Entity Framework                                                                  |         |
-|                      | LINQ                                                                              |         |
-|                      | DB Migrations                                                                     |    -    |
+|                      | Entity Framework                                                                  |    x    |
+|                      | LINQ                                                                              |    x    |
+|                      | DB Migrations                                                                     |    x    |
 |                      | Mapster                                                                           |         |
 |                      | Unit Tests                                                                        |    x    |
 |                      | Database (SQL Server)                                                             |    -    |
