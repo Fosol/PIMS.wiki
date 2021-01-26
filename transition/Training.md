@@ -76,18 +76,19 @@ x = Covered, \- = Introduced
 | Infrastructure       | Cloud based tools and infrastructure.                                             |         |
 |                      | GitHub                                                                            |    -    |
 |                      | GitHub - Branches                                                                 |    -    |
-|                      | OpenShift - overview                                                              |         |
-|                      | OpenShift - Projects/Namespaces (tools, dev, test, prod)                          |         |
-|                      | OpenShift - Build Configuration                                                   |         |
+|                      | GitHub - Tags                                                                     |    -    |
+|                      | OpenShift - overview                                                              |    -    |
+|                      | OpenShift - Projects/Namespaces (tools, dev, test, prod)                          |    -    |
+|                      | OpenShift - Build Configuration                                                   |    -    |
 |                      | OpenShift - Deploy Configuration                                                  |         |
 |                      | OpenShift - Secrets                                                               |    -    |
 |                      | OpenShift - Config Maps                                                           |    -    |
 |                      | OpenShift - Routes                                                                |         |
-|                      | OpenShift - CLI                                                                   |         |
-|                      | OpenShift - Pods                                                                  |         |
+|                      | OpenShift - CLI                                                                   |    -    |
+|                      | OpenShift - Pods                                                                  |    -    |
 |                      | Common Hosted Email Service (CHES)                                                |    -    |
 |                      | Geocoder                                                                          |    -    |
-|                      | SQL Server                                                                        |         |
+|                      | SQL Server                                                                        |    -    |
 |                      | Database Backup                                                                   |         |
 |                      | Monitoring                                                                        |         |
 |                      | Kibana                                                                            |         |
