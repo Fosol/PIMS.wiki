@@ -78,12 +78,12 @@ x = Covered, \- = Introduced
 |                      | GitHub - Branches                                                                 |    -    |
 |                      | GitHub - Tags                                                                     |    -    |
 |                      | OpenShift - overview                                                              |    -    |
-|                      | OpenShift - Projects/Namespaces (tools, dev, test, prod)                          |    -    |
-|                      | OpenShift - Build Configuration                                                   |    -    |
-|                      | OpenShift - Deploy Configuration                                                  |         |
-|                      | OpenShift - Secrets                                                               |    -    |
+|                      | OpenShift - Projects/Namespaces (tools, dev, test, prod)                          |    x    |
+|                      | OpenShift - Build Configuration                                                   |    x    |
+|                      | OpenShift - Deploy Configuration                                                  |    -    |
+|                      | OpenShift - Secrets                                                               |    x    |
 |                      | OpenShift - Config Maps                                                           |    -    |
-|                      | OpenShift - Routes                                                                |         |
+|                      | OpenShift - Routes                                                                |    -    |
 |                      | OpenShift - CLI                                                                   |    -    |
 |                      | OpenShift - Pods                                                                  |    -    |
 |                      | Common Hosted Email Service (CHES)                                                |    -    |
