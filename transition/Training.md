@@ -93,7 +93,7 @@ x = Covered, \- = Introduced
 |                      | Monitoring                                                                        |         |
 |                      | Kibana                                                                            |         |
 |                      | Grafana                                                                           |         |
-|                      | Keycloak                                                                          |    -    |
+|                      | Keycloak                                                                          |    x    |
 | DevOps               | DevOps tools, pipelines and processes.                                            |         |
 |                      | GitHub - Pull Requests                                                            |    -    |
 |                      | Jenkins                                                                           |         |
