@@ -27,9 +27,9 @@ x = Covered, \- = Introduced
 |                      | Disposal Projects                                                                 |    x    |
 |                      | Surplus Property Program (SPP)                                                    |    x    |
 |                      | Enhanced Referral Process (ERP)                                                   |    x    |
-|                      | Exemption                                                                         |    -    |
+|                      | Exemption                                                                         |    x    |
 |                      | Surplus Property List (SPL)                                                       |    x    |
-|                      | SPL Reporting                                                                     |    -    |
+|                      | SPL Reporting                                                                     |    x    |
 |                      | Light Workflow Engine                                                             |    x    |
 |                      | Notifications                                                                     |    x    |
 | Frontend development | Web application provides the user interface to the PIMS solution                  |         |
@@ -59,7 +59,7 @@ x = Covered, \- = Introduced
 |                      | MVC                                                                               |    x    |
 |                      | Swagger                                                                           |    x    |
 |                      | DAL                                                                               |    x    |
-|                      | CHES                                                                              |    -    |
+|                      | CHES                                                                              |    x    |
 |                      | Geocoder                                                                          |    -    |
 |                      | Keycloak                                                                          |    x    |
 |                      | Entity Framework                                                                  |    x    |
