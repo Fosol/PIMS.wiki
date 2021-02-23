@@ -39,21 +39,22 @@ The PIMS technical architecture stack continues to grow as features and enhancem
 
 ## Overview
 
-| Subject                                                          | Description                                                   |
-| ---------------------------------------------------------------- | ------------------------------------------------------------- |
-| [Start Developing](Development)                                  | How to get your local environment setup and start development |
-| [GitHub Workflow](GitHub-Workflow)                               | How we use git and GitHub                                     |
-| [Architecture](Architecture)                                     | PIMS architecture design information                          |
-| [Security](Architecture-Security)                                | PIMS security information                                     |
-| [Database](Database)                                             | PIMS database design information                              |
-| [API](API)                                                       | PIMS RESTful API information                                  |
-| [Swagger](https://pims.gov.bc.ca/api-docs/index.html)            | Swagger documentation for API                                 |
-| [APP](APP)                                                       | PIMS Application information                                  |
-| [OpenShift](https://github.com/bcgov/PIMS/tree/master/openshift) | OpenShift documentation                                       |
-| [DevOps CI/CD](DevOps)                                           | DevOps documentation                                          |
-| [Code Quality](Code-Quality)                                     | Code Quality information                                      |
-| [Transition Plan](TransitionPlan)                                | Transition Plan and Roadmap                                   |
-| [Versions](Versions)                                             | Version information                                           |
+| Subject                                                                         | Description                                                   |
+| ------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| [Start Developing](Development)                                                 | How to get your local environment setup and start development |
+| [GitHub Workflow](GitHub-Workflow)                                              | How we use git and GitHub                                     |
+| [Architecture](Architecture)                                                    | PIMS architecture design information                          |
+| [Security](Architecture-Security)                                               | PIMS security information                                     |
+| [Database](Database)                                                            | PIMS database design information                              |
+| [API](API)                                                                      | PIMS RESTful API information                                  |
+| [Swagger](https://pims.gov.bc.ca/api-docs/index.html)                           | Swagger documentation for API                                 |
+| [APP](APP)                                                                      | PIMS Application information                                  |
+| [OpenShift](https://github.com/bcgov/PIMS/tree/master/openshift)                | OpenShift documentation                                       |
+| [DevOps CI/CD](DevOps)                                                          | DevOps documentation                                          |
+| [Code Quality](Code-Quality)                                                    | Code Quality information                                      |
+| [Transition Plan](TransitionPlan)                                               | Transition Plan and Roadmap                                   |
+| [Versions](Versions)                                                            | Version information                                           |
+| [Bulk Agency Transfer](https://github.com/bcgov/PIMS/wiki/Agency-Bulk-Transfer) | How to bulk transfer properties to another agency             |
 
 ## Features
 
