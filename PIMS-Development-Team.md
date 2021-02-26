@@ -7,10 +7,13 @@
 * Devin Smith - Full Stack Developer 
 * [Jonny Toombs](https://www.linkedin.com/in/jonny-toombs-a90288192/)
 * [Goeme Nthomiwa - Full Stack Developer](https://www.linkedin.com/in/goeme-nthomiwa-41706a42/)
+* [Bobbi Bjornholt - UX & UI Wizard](https://www.linkedin.com/in/bobbibjornholt/)
+* [Alex Galbraith - Developer](https://www.linkedin.com/in/alex-galbraith-2789181b7/)
 
-## Past contributing team members
-* [Alejandro Sanchez](https://www.linkedin.com/in/asanchezr/)
-* [Christine Park](https://www.linkedin.com/in/christine-park-0539025/)
+
+_## Past contributing team members_
+_* [Alejandro Sanchez](https://www.linkedin.com/in/asanchezr/)_
+_* [Christine Park](https://www.linkedin.com/in/christine-park-0539025/)_
 
 
 ## From the BC Government:
