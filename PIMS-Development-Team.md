@@ -1,5 +1,5 @@
 
-With much gratitude and appreciation I would like to acknowledge the people who have made PIMS a success. PIMS success wouldn't have been possible without the dedication, commitment, blood, sweat and tears of the following talented leaders and innovators.
+With much gratitude and appreciation I would like to acknowledge the people who have made PIMS a success. PIMS is a success due to the dedication, commitment, blood, sweat and tears of the following talented leaders and innovators.
 
 From [Quartech](https://www.quartech.com/):
 
