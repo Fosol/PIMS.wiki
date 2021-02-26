@@ -11,14 +11,14 @@
 * [Alex Galbraith - Developer](https://www.linkedin.com/in/alex-galbraith-2789181b7/)
 
 
-_## Past contributing team members_
-_* [Alejandro Sanchez](https://www.linkedin.com/in/asanchezr/)_
-_* [Christine Park](https://www.linkedin.com/in/christine-park-0539025/)_
+## Past contributing team members_
+* [Alejandro Sanchez](https://www.linkedin.com/in/asanchezr/)
+* [Christine Park](https://www.linkedin.com/in/christine-park-0539025/)
 
 
 ## From the BC Government:
 
-* [Mikaela Bertucci - Product Owner](https://www.linkedin.com/in/mikaelastevenson/)Meghan Peebles - Scrum Master 
+* [Mikaela Bertucci - Product Owner](https://www.linkedin.com/in/mikaelastevenson/)Meghan Peebles - Scrum Master
 * Meghan Peebles - Scrum Master 
 * Bruce Elder - Developer 
 * Lawrence Lau - Developer 
