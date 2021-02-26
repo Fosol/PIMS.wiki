@@ -15,10 +15,10 @@
 
 ## From the BC Government:
 
-[Mikaela Bertucci - Product Owner](https://www.linkedin.com/in/mikaelastevenson/)Meghan Peebles - Scrum Master 
-Meghan Peebles - Scrum Master 
-Bruce Elder - Developer 
-Lawrence Lau - Developer 
+* [Mikaela Bertucci - Product Owner](https://www.linkedin.com/in/mikaelastevenson/)Meghan Peebles - Scrum Master 
+* Meghan Peebles - Scrum Master 
+* Bruce Elder - Developer 
+* Lawrence Lau - Developer 
 
 And many behind the scenes players who collaborated had faith and trust in our team 
 * REBS, 
