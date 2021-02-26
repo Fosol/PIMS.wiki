@@ -3,7 +3,7 @@
 ## From Quartech:
 [Quartech](https://www.quartech.com/)
 
-Jeremy Foster - Technical Architect, Scrum Master
+[Jeremy Foster - Technical Architect, Scrum Master](https://www.linkedin.com/in/jeremy-foster-276074196/)
 Devin Smith - Full Stack Developer 
 [Jonny Toombs](https://www.linkedin.com/in/jonny-toombs-a90288192/)
 [Goeme Nthomiwa - Full Stack Developer](https://www.linkedin.com/in/goeme-nthomiwa-41706a42/)
