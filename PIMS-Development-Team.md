@@ -25,10 +25,10 @@ From [Quartech](https://www.quartech.com/):
 * Lawrence Lau - Developer 
 
 And many behind the scenes players who collaborated had faith and trust in our team 
-* REBS, 
-* IMB, 
-* Exchange Lab, 
-* Ministry Stakeholders, and 
+* REBS
+* IMB
+* Exchange Lab
+* Ministry Stakeholders
 * Strategic Real Estate Services 
 
 
