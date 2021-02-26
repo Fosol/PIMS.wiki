@@ -1,7 +1,8 @@
-# PIMS success wouldn't have been possible without the dedication, commitment, blood, sweat and tears of the following talented leaders and innovators.
 
-## From Quartech:
-[Quartech](https://www.quartech.com/)
+With much gratitude and appreciation I would like to acknowledge the people who have made PIMS a success. PIMS success wouldn't have been possible without the dedication, commitment, blood, sweat and tears of the following talented leaders and innovators.
+
+From [Quartech](https://www.quartech.com/):
+
 
 * [Jeremy Foster - Technical Architect, Scrum Master](https://www.linkedin.com/in/jeremy-foster-276074196/)
 * Devin Smith - Full Stack Developer 
@@ -29,3 +30,5 @@ And many behind the scenes players who collaborated had faith and trust in our t
 * Exchange Lab, 
 * Ministry Stakeholders, and 
 * Strategic Real Estate Services 
+
+
