@@ -14,8 +14,10 @@ Past contributing team members
 
 
 From the BC Government:
-[Mikaela Bertucci - Product Owner](https://www.linkedin.com/in/mikaelastevenson/)
-Meghan Peebles - Scrum Master 
+
+[Mikaela Bertucci - Product Owner](https://www.linkedin.com/in/mikaelastevenson/)Meghan Peebles - Scrum Master 
+
 Bruce Elder - Developer 
+
 Lawrence Lau - Developer 
 
