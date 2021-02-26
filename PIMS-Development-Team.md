@@ -1,0 +1,21 @@
+PIMS success wouldn't have been possible without the dedication, commitment, blood, sweat and tears of the following talented leaders and innovators.
+
+From Quartech:
+[Quartech](https://www.quartech.com/)
+
+Jeremy Foster - Technical Architect, Scrum Master
+Devin Smith - Full Stack Developer 
+[Jonny Toombs](https://www.linkedin.com/in/jonny-toombs-a90288192/)
+[Goeme Nthomiwa - Full Stack Developer](https://www.linkedin.com/in/goeme-nthomiwa-41706a42/)
+
+Past contributing team members
+[Alejandro Sanchez](https://www.linkedin.com/in/asanchezr/)
+[Christine Park](https://www.linkedin.com/in/christine-park-0539025/)
+
+
+From the BC Government:
+[Mikaela Bertucci - Product Owner](https://www.linkedin.com/in/mikaelastevenson/)
+Meghan Peebles - Scrum Master 
+Bruce Elder - Developer 
+Lawrence Lau - Developer 
+
