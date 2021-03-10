@@ -35,8 +35,8 @@ Each Role is composed of one or more Claims.
 | - | - | - |
 | System Administrator | Manage all users within PIMS. | system-administrator |
 | Agency Administrator | Manage only users within an agency (and sub-agencies). | agency-administrator, project-delete  |
-| Real Estate Manager | Submit properties belonging to their agency (and sub-agencies) to inventory and submit Disposal Projects. | dispose-request, project-add, project-delete, project-edit, project-view, property-edit, property-view, property-delete, property-add, sensitive-view |
-| Real Estate Analyst | Edit properties belonging to their agency (and sub-agencies) in inventory and create Disposal Projects. | project-add, project-delete, project-edit, project-view, property-edit, property-view, property-delete, property-add, sensitive-view|
+| Real Estate Manager | The ability to add and update properties in PIMS. As well as the ability to create and submit Disposal Projects. - Submit properties belonging to their agency (and sub-agencies) to inventory and submit Disposal Projects. | dispose-request, project-add, project-delete, project-edit, project-view, property-edit, property-view, property-delete, property-add, sensitive-view |
+| Real Estate Analyst | The ability to add and update properties in PIMS. As well as the ability to create a Disposal Project. Real Estate Analyst cannot submit a project only the Real Estate Manager can submit a project.  - Projects.Edit properties belonging to their agency (and sub-agencies) in inventory and create Disposal Projects. | project-add, project-delete, project-edit, project-view, property-edit, property-view, property-delete, property-add, sensitive-view|
 | SRES | Access Disposal Projects and edit all properties within inventory. | admin-projects, admin-properties, dispose-approve, project-delete, property-delete |
 | SRES Financial Manager | Access to SPL Report. | reports-view, reports-spl |
 
