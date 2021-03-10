@@ -33,13 +33,15 @@ Each Role is composed of one or more Claims.
 
 | Role | Description | Claims |
 | - | - | - |
-| System Administrator | Manage all users within PIMS. | system-administrator |
+| System Administrator | Manage all users within PIMS. Add Agencies and Sub Agencies to PIMS. | system-administrator |
 | Agency Administrator | Manage only users within an agency (and sub-agencies). DO NOT USE THIS ROLE IT HAS NOT BEEN FULLY TESTED | agency-administrator, project-delete  |
 | Real Estate Manager - Submit/Edit Properties | The ability to submit/edit properties that belong to the agency they belong to. If the user belongs to a parent agency such as Education then this role also enables the user to submit/edit properties on behalf of a sub agency, such as a school district.  | property-edit, property-view, property-delete, property-add, sensitive-view |
 |Real Estate Manager - Create and Submit Projects | The ability to create and submit Disposal Projects for the agency that they belong to. If the user belongs to a parent agency such as Education then this role also enables the user to create and submit Disposal Projects on behalf of a sub agency, such as a school district.  | dispose-request, project-add, project-delete, project-edit, project-view |
-| Real Estate Analyst | The ability to add and update properties in for the agency they belong to. As well as the ability to create a Disposal Project for the agency they belong to. Real Estate Analyst cannot submit a Disposal Project only the Real Estate Manager can submit a Disposal Project. Edit properties belonging to their agency (and sub-agencies) in inventory and create Disposal Projects. | project-add, project-delete, project-edit, project-view, property-edit, property-view, property-delete, property-add, sensitive-view|
-| SRES | Access Disposal Projects and edit all properties within inventory. | admin-projects, admin-properties, dispose-approve, project-delete, property-delete |
-| SRES Financial Manager | Access to SPL Report. | reports-view, reports-spl |
+| Real Estate Analyst | The ability to add and update properties in for the agency they belong to. As well as the ability to create a Disposal Project for the agency they belong to. Real Estate Analyst cannot submit a Disposal Project only the Real Estate Manager can submit a Disposal Project.  | project-add, project-delete, project-edit, project-view, property-edit, property-view, property-delete, property-add, sensitive-view|
+| SRES | The ability to add/edit/delete properties for any agency in PIMS. The ability to create, approve, cancel, deny Disposal Projects in PIMS. | admin-projects, admin-properties, dispose-approve, project-delete, property-delete |
+| SRES Financial Manager | Access to SPL Report section, create final reports, delete reports. | reports-view, reports-spl |
+| SRES Financial Reporter | Access to SPL Report section | reports-view, reports-spl |
+
 
 #### Claims
 
