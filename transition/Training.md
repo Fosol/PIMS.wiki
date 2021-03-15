@@ -6,7 +6,7 @@ x = Covered, \- = Introduced
 
 | Milestone            | Topics                                                                            | Covered |
 | -------------------- | --------------------------------------------------------------------------------- | :-----: |
-| Local Environments   | Setup Docker, Docker-Compose, Git, Tooling, Testing, Configuration, Pull Requests |         |
+| Local Environments   | Setup Docker, Docker-Compose, Git, Tooling, Testing, Configuration, Pull Requests |    -    |
 |                      | Docker                                                                            |    x    |
 |                      | Docker-Compose                                                                    |    x    |
 |                      | Docker Desktop                                                                    |    x    |
@@ -21,7 +21,7 @@ x = Covered, \- = Introduced
 |                      | Node, Node Version Manager (nvm), Node Package Manager (npm)                      |    -    |
 |                      | Rocket.Chat                                                                       |    -    |
 |                      | Web Resources                                                                     |    -    |
-| PIMS Solution        | The purpose of the solution and the user experience                               |         |
+| PIMS Solution        | The purpose of the solution and the user experience                               |    -    |
 |                      | Map                                                                               |    x    |
 |                      | Inventory                                                                         |    x    |
 |                      | Disposal Projects                                                                 |    x    |
@@ -32,7 +32,7 @@ x = Covered, \- = Introduced
 |                      | SPL Reporting                                                                     |    x    |
 |                      | Light Workflow Engine                                                             |    x    |
 |                      | Notifications                                                                     |    x    |
-| Frontend development | Web application provides the user interface to the PIMS solution                  |         |
+| Frontend development | Web application provides the user interface to the PIMS solution                  |    -    |
 |                      | Container                                                                         |    x    |
 |                      | Configuration                                                                     |    x    |
 |                      | Dependencies                                                                      |    x    |
@@ -48,7 +48,7 @@ x = Covered, \- = Introduced
 |                      | Unit Tests                                                                        |    -    |
 |                      | Authentication                                                                    |    -    |
 |                      | Authorization                                                                     |    -    |
-| Backend development  | OpenAPI, RESTful services provide the backbone of the PIMS solution               |         |
+| Backend development  | OpenAPI, RESTful services provide the backbone of the PIMS solution               |    -    |
 |                      | Container                                                                         |    x    |
 |                      | Configuration                                                                     |    x    |
 |                      | Dependencies                                                                      |    x    |
@@ -73,16 +73,16 @@ x = Covered, \- = Introduced
 |                      | Authorization                                                                     |    x    |
 |                      | Logging                                                                           |         |
 |                      | GIS                                                                               |         |
-| Infrastructure       | Cloud based tools and infrastructure.                                             |         |
+| Infrastructure       | Cloud based tools and infrastructure.                                             |    -    |
 |                      | GitHub                                                                            |    -    |
 |                      | GitHub - Branches                                                                 |    -    |
 |                      | GitHub - Tags                                                                     |    -    |
-|                      | OpenShift - overview                                                              |    -    |
+|                      | OpenShift - overview                                                              |    x    |
 |                      | OpenShift - Projects/Namespaces (tools, dev, test, prod)                          |    x    |
 |                      | OpenShift - Build Configuration                                                   |    x    |
 |                      | OpenShift - Deploy Configuration                                                  |    -    |
 |                      | OpenShift - Secrets                                                               |    x    |
-|                      | OpenShift - Config Maps                                                           |    -    |
+|                      | OpenShift - Config Maps                                                           |    x    |
 |                      | OpenShift - Routes                                                                |    -    |
 |                      | OpenShift - CLI                                                                   |    -    |
 |                      | OpenShift - Pods                                                                  |    -    |
@@ -90,12 +90,12 @@ x = Covered, \- = Introduced
 |                      | Geocoder                                                                          |    -    |
 |                      | SQL Server                                                                        |    -    |
 |                      | Database Backup                                                                   |         |
-|                      | Monitoring                                                                        |         |
-|                      | Kibana                                                                            |         |
-|                      | Grafana                                                                           |         |
+|                      | Monitoring                                                                        |    -    |
+|                      | Kibana                                                                            |    -    |
+|                      | Grafana                                                                           |    -    |
 |                      | Keycloak                                                                          |    x    |
-| DevOps               | DevOps tools, pipelines and processes.                                            |         |
-|                      | GitHub - Pull Requests                                                            |    -    |
+| DevOps               | DevOps tools, pipelines and processes.                                            |    -    |
+|                      | GitHub - Pull Requests                                                            |    x    |
 |                      | Jenkins                                                                           |         |
 |                      | BrowserStack                                                                      |         |
 |                      | SonarQube                                                                         |         |
