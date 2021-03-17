@@ -84,7 +84,7 @@ The `NotificationTemplate` entity will need to include the following properties;
 | URL                               |  HTTP  | Query | Body     | Description                                             |
 | --------------------------------- | :----: | ----- | -------- | ------------------------------------------------------- |
 | /api/notifications/templates      |  GET   |       |          | Returns all the notification templates                  |
-| /api/notifications/tempaltes/{id} |  GET   |       |          | Return the notification template for the specified 'id' |
+| /api/notifications/templates/{id} |  GET   |       |          | Return the notification template for the specified 'id' |
 | /api/notifications/templates      |  POST  |       | Template | Add a new notification template                         |
 | /api/notifications/templates/{id} |  PUT   |       | Template | Update the notification template                        |
 | /api/notifications/templates/{id} | DELETE |       | Template | Delete the notification template                        |

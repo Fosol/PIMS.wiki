@@ -38,11 +38,11 @@ Presently MS SQL Server doesn't require more than 1 GB of memory, even under loa
 The database is backed up daily by a **cron** job service provided by a pod running in each namespace/environment (dev, test, prod).
 This service is fully configurable and also provides a way to adhoc backup, verify and restore.
 
-| Link                                                                                                | Description                                                                |
-| --------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| [DevOps configuration](https://github.com/bcgov/PIMS/blob/dev/openshift/templates/backup/README.md) | How to configure database backup for each environment                      |
-| [Container image](https://github.com/BCDevOps/backup-container)                                     | Detailed information about the database backup container and configuration |
-| [Disaster Recovery](https://github.com/bcgov/PIMS/wiki/Disaster-Recovery)                           | How to use the database backup and recovery scripts                        |
+| Link                                                                                                    | Description                                                                |
+| ------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| [DevOps configuration](https://github.com/bcgov/PIMS/blob/dev/openshift/4.0/templates/backup/README.md) | How to configure database backup for each environment                      |
+| [Container image](https://github.com/BCDevOps/backup-container)                                         | Detailed information about the database backup container and configuration |
+| [Disaster Recovery](https://github.com/bcgov/PIMS/wiki/Disaster-Recovery)                               | How to use the database backup and recovery scripts                        |
 
 ### Enterprise Relational Diagram
 

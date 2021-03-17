@@ -72,7 +72,7 @@ Syntax for the command can be read in the before mentioned help, and [here](http
 
 You can find the connection information by looking at the **Resource/Config Maps** in OpenShift.
 Look at the **backup-conf** Config Map.
-This information is also found within source code - [here](https://github.com/bcgov/PIMS/blob/dev/openshift/templates/backup/backup.conf)
+This information is also found within source code - [here](https://github.com/bcgov/PIMS/blob/dev/openshift/3.11/templates/backup/backup.conf)
 
 ```bash
 ./backup.sh -r mssql=pimd-db-prod:1433/pims

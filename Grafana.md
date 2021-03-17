@@ -2,7 +2,7 @@
 
 To assist in monitoring the performance of the PIMS solution Grafana and Prometheus have been setup and configured.
 
-<img src="./images/grafana.svg" width="25"> **Grafana** allows you to query, visualise, alert on and understand your metrics no matter where they are stored.  Create, explore, and share dashboards with your team and foster a data driven culture.
+<img src="./images/grafana.svg" width="25"> **Grafana** allows you to query, visualise, alert on and understand your metrics no matter where they are stored. Create, explore, and share dashboards with your team and foster a data driven culture.
 
 <img src="./images/prometheus.svg" width="25"> **Prometheus** is an open-source systems monitoring and alerting toolkit.
 
@@ -19,4 +19,4 @@ Using your GitHub account that is signed into OpenShift you can login to Grafana
 ## More Information
 
 - [Grafana support for Prometheus](https://prometheus.io/docs/visualization/grafana/)
-- [DevOps](https://github.com/bcgov/PIMS/tree/master/openshift/templates/monitoring)
+- [DevOps](https://github.com/bcgov/PIMS/tree/master/openshift/3.11/templates/monitoring)
